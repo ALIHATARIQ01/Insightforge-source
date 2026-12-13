@@ -1,0 +1,3 @@
+# Optional extras (not needed for the P0 MVP)
+anthropic   # only for the optional Anthropic backend (ANTHROPIC_API_KEY + ANTHROPIC_MODEL)
+shap        # optional explainability extra (Phase 6)

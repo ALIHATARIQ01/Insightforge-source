@@ -1,0 +1,1026 @@
+customer_id,gender,signup_date,tenure_months,contract,monthly_charges,support_calls,region,churn_reason_code,churn
+C100000,Male,23/04/2021,68.0,Month-to-month,$70.19,3.0,South,NONE,0
+C100001,Female,19/02/2022,45.0,Two year,$26.67,0.0,West,NONE,0
+C100002,Male,05/09/2021,49.0,Two year,$39.94,0.0,North,NONE,0
+C100003,Male,01/04/2023,64.0,Month-to-month,$91.57,4.0,West,R2,1
+C100004,Male,25/09/2021,42.0,One year,$46.14,3.0,South,NONE,0
+C100005,Male,12/04/2021,56.0,Month-to-month,$75.61,1.0,South,R3,1
+C100006,Male,25/03/2023,60.0,Month-to-month,$63.76,3.0,North,NONE,0
+C100007,Male,17/02/2023,16.0,Month-to-month,$44.11,0.0,East,R3,1
+C100008,Male,05/02/2023,4.0,Month-to-month,$58.04,0.0,East,R3,1
+C100009,Female,02/11/2022,22.0,Month-to-month,$54.72,1.0,West,NONE,0
+C100010,Female,21/02/2022,21.0,One year,$55.25,0.0,East,NONE,0
+C100011,Male,11/01/2021,63.0,One year,$80.07,1.0,East,NONE,0
+C100012,Male,06/12/2021,65.0,Month-to-month,$78.05,5.0,West,NONE,0
+C100013,Male,10/10/2022,1.0,One year,$53.45,0.0,South,R2,1
+C100014,Male,15/10/2021,36.0,Two year,$46.86,1.0,West,NONE,0
+C100015,Female,23/11/2021,59.0,Month-to-month,$70.65,1.0,South,NONE,0
+C100016,Female,17/04/2023,10.0,month-to-month,$63.00,1.0,South,NONE,0
+C100017,Female,02/04/2022,57.0,One year,$85.57,1.0,West,NONE,0
+C100018,Female,26/08/2021,9.0,Month-to-month,$118.11,3.0,East,NONE,0
+C100019,Male,11/04/2022,34.0,One year,$81.86,0.0,East,NONE,0
+C100020,Female,09/03/2023,58.0,Month-to-month,$64.31,5.0,West,R2,1
+C100021,Female,24/10/2022,22.0,One year,$61.56,1.0,North,NONE,0
+C100022,Male,25/04/2022,25.0,Month-to-month,$47.87,2.0,West,R3,1
+C100023,Male,14/03/2022,20.0,Month-to-month,$46.87,4.0,South,R2,1
+C100024,Female,03/12/2022,52.0,Month-to-month,$44.93,3.0,South,NONE,0
+C100025,Male,27/07/2022,19.0,One year,$57.09,0.0,East,NONE,0
+C100026,Female,31/01/2023,71.0,Month-to-month,$56.46,1.0,South,R1,1
+C100027,Female,17/07/2021,32.0,Two year,$79.87,1.0,North,NONE,0
+C100028,Male,23/06/2022,34.0,Month-to-month,$57.02,1.0,East,R2,1
+C100029,Female,05/03/2021,36.0,Month-to-month,$61.05,0.0,South,NONE,0
+C100030,Female,25/07/2022,42.0,Month-to-month,$40.63,0.0,South,NONE,0
+C100031,Male,25/08/2022,40.0,Month-to-month,$97.89,1.0,East,NONE,0
+C100032,Female,29/05/2021,37.0,Month-to-month,$75.14,3.0,South,NONE,0
+C100033,Female,09/06/2023,71.0,One year,$100.78,2.0,North,NONE,0
+C100034,Female,24/09/2022,58.0,One year,$80.94,2.0,West,NONE,0
+C100035,Female,11/03/2021,57.0,Month-to-month,$94.79,-999.0,South,NONE,0
+C100036,Male,07/05/2023,50.0,Month-to-month,$60.03,0.0,East,NONE,0
+C100037,Male,31/03/2023,45.0,Month-to-month,$79.34,2.0,West,NONE,0
+C100038,Male,20/01/2021,25.0,One year,$119.11,1.0,North,NONE,0
+C100039,Female,12/12/2021,71.0,Month-to-month,$40.53,2.0,North,NONE,0
+C100040,Female,15/08/2022,34.0,Two year,$88.53,1.0,East,NONE,0
+C100041,Female,11/08/2022,16.0,month-to-month,$98.96,2.0,North,R2,1
+C100042,Male,29/03/2022,,One year,$73.42,0.0,East,NONE,0
+C100043,Male,28/08/2021,12.0,One year,$80.30,0.0,West,R2,1
+C100044,Female,28/04/2023,61.0,One year,$90.59,3.0,West,NONE,0
+C100045,Male,15/09/2022,44.0,Month-to-month,$51.59,1.0,East,NONE,0
+C100046,Female,08/07/2021,9.0,Month-to-month,$73.35,2.0,West,NONE,0
+C100047,Female,28/01/2022,4.0,Month-to-month,$47.24,2.0,South,R1,1
+C100048,Male,22/01/2021,32.0,Month-to-month,$51.18,0.0,East,R2,1
+C100049,Female,17/12/2022,3.0,Month-to-month,$52.37,0.0,West,NONE,0
+C100050,Male,10/01/2021,11.0,Month-to-month,$62.07,1.0,South,NONE,0
+C100051,Female,07/09/2021,37.0,One year,$68.00,2.0,North,R2,1
+C100052,Male,22/07/2021,69.0,Month-to-month,$74.26,0.0,West,R3,1
+C100053,Female,27/10/2021,34.0,Month-to-month,$35.98,2.0,North,NONE,0
+C100054,Female,17/02/2022,58.0,Month-to-month,$105.54,3.0,North,NONE,0
+C100055,Male,17/07/2022,66.0,Month-to-month,$88.67,1.0,West,R2,1
+C100056,Male,16/05/2021,59.0,Two year,$79.87,2.0,East,NONE,0
+C100057,Male,05/04/2021,45.0,Month-to-month,$57.67,0.0,East,NONE,0
+C100058,Female,28/01/2021,32.0,Month-to-month,$63.17,2.0,East,R2,1
+C100059,Male,28/05/2023,37.0,Month-to-month,$76.22,3.0,South,R1,1
+C100060,Male,02/05/2021,19.0,Month-to-month,$73.43,1.0,West,R2,1
+C100061,Female,01/07/2022,36.0,Month-to-month,$30.58,0.0,unknown,NONE,0
+C100062,Male,07/03/2023,27.0,Month-to-month,$80.19,2.0,South,NONE,0
+C100063,Male,26/05/2023,18.0,Month-to-month,$124.76,3.0,North,R2,1
+C100064,Male,15/01/2022,71.0,Month-to-month,$27.13,0.0,South,NONE,0
+C100065,Female,10/06/2021,1.0,One year,$85.39,5.0,South,R2,1
+C100066,Female,18/08/2022,7.0,Month-to-month,$72.57,1.0,West,R3,1
+C100067,male ,01/10/2022,14.0,One year,$62.71,1.0,East,R3,1
+C100068,Female,11/05/2022,69.0,Month-to-month,$93.14,0.0,West,NONE,0
+C100069,Male,01/07/2021,50.0,Month-to-month,$40.73,0.0,West,NONE,0
+C100070,Female,01/03/2023,63.0,Two year,$68.34,1.0,East,NONE,0
+C100071,Male,16/03/2021,15.0,Month-to-month,$95.04,1.0,South,NONE,0
+C100072,Male,24/03/2022,52.0,Two year,$60.96,0.0,North,NONE,0
+C100073,Male,03/02/2022,27.0,Two year,$56.41,4.0,North,NONE,0
+C100074,Female,06/05/2022,600.0,One year,$67.36,2.0,South,NONE,0
+C100075,Female,01/03/2022,1.0,Month-to-month,$55.86,0.0,North,R2,1
+C100076,Male,16/02/2022,44.0,One year,$96.78,1.0,South,NONE,0
+C100077,Female,18/05/2022,59.0,One year,$46.36,1.0,South,NONE,0
+C100078,Male,14/09/2021,48.0,One year,$82.94,3.0,North,NONE,0
+C100079,Female,24/02/2022,11.0,Month-to-month,$39.27,1.0,East,R2,1
+C100080,Male,04/08/2022,38.0,Two year,$78.75,3.0,West,R1,1
+C100081,Male,26/06/2021,19.0,Two year,$62.84,5.0,East,NONE,0
+C100082,Female,23/12/2022,69.0,Month-to-month,$15.00,0.0,East,NONE,0
+C100083,Female,06/09/2022,63.0,Month-to-month,$64.88,2.0,East,NONE,0
+C100084,Male,07/08/2022,14.0,Month-to-month,$43.06,3.0,South,R1,1
+C100085,Male,28/08/2021,37.0,Two year,$55.86,2.0,West,R1,1
+C100086,Male,12/05/2023,67.0,Two year,$96.63,2.0,East,NONE,0
+C100087,Female,19/09/2021,61.0,Two year,$42.03,1.0,East,NONE,0
+C100088,Male,24/12/2022,51.0,One year,$43.20,1.0,West,NONE,0
+C100089,Male,05/12/2022,46.0,One year,$94.62,2.0,East,NONE,0
+C100090,Male,12/06/2023,3.0,One year,$67.38,0.0,South,NONE,0
+C100091,Female,06/09/2022,53.0,One year,$96.69,0.0,East,NONE,0
+C100092,Male,02/04/2023,34.0,Two year,$71.65,1.0,East,NONE,0
+C100093,Male,17/10/2022,7.0,One year,$46.86,1.0,East,NONE,0
+C100094,Female,15/03/2022,18.0,Month-to-month,$63.64,0.0,East,NONE,0
+C100095,Female,10/04/2023,39.0,Month-to-month,$90.28,1.0,East,R2,1
+C100096,Female,19/06/2022,52.0,Month-to-month,$84.35,0.0,North,NONE,0
+C100097,FEMALE,07/02/2023,37.0,One year,$65.02,2.0,West,NONE,0
+C100098,Male,13/02/2021,44.0,One year,$66.00,0.0,unknown,NONE,0
+C100099,Female,17/07/2021,62.0,Month-to-month,$62.69,2.0,North,NONE,0
+C100100,Female,07/01/2022,49.0,Two year,$53.11,1.0,North,NONE,0
+C100101,Female,29/05/2023,26.0,One year,$104.72,4.0,East,R1,1
+C100102,Male,17/03/2022,46.0,Month-to-month,$65.15,2.0,North,NONE,0
+C100103,Male,14/04/2022,43.0,Month-to-month,$41.74,1.0,North,NONE,0
+C100104,Male,04/08/2021,8.0,Month-to-month,$55.19,2.0,West,NONE,0
+C100105,Female,18/05/2022,5.0,Month-to-month,$79.94,3.0,North,R2,1
+C100106,Female,07/06/2023,47.0,Month-to-month,$78.19,2.0,North,NONE,0
+C100107,Female,08/09/2021,,Month-to-month,$62.18,2.0,West,NONE,0
+C100108,Male,01/03/2023,43.0,Two year,$51.25,0.0,West,NONE,0
+C100109,Female,15/12/2021,23.0,Month-to-month,$65.49,1.0,South,R1,1
+C100110,male ,31/05/2022,17.0,Two year,$30.59,1.0,West,NONE,0
+C100111,Male,17/05/2022,11.0,One year,$38.23,0.0,East,NONE,0
+C100112,Female,26/02/2023,28.0,Two year,$81.43,2.0,South,NONE,0
+C100113,Male,31/01/2021,58.0,Month-to-month,$55.14,4.0,North,NONE,0
+C100114,Male,19/01/2021,29.0,Month-to-month,$72.71,0.0,East,NONE,0
+C100115,Female,11/10/2022,27.0,One year,$90.05,2.0,East,NONE,0
+C100116,Male,28/12/2021,41.0,Month-to-month,$78.36,1.0,South,NONE,0
+C100117,Female,10/11/2021,70.0,Month-to-month,$65.42,1.0,North,NONE,0
+C100118,Female,23/03/2023,28.0,One year,$108.76,-999.0,East,NONE,0
+C100119,Female,15/09/2022,42.0,One year,$78.73,0.0,East,NONE,0
+C100120,Female,19/01/2021,32.0,Month-to-month,$57.71,2.0,East,NONE,0
+C100121,Male,21/10/2022,43.0,Month-to-month,$80.05,2.0,West,R3,1
+C100122,Female,20/05/2022,32.0,Two year,$73.39,3.0,North,NONE,0
+C100123,Female,11/07/2022,46.0,Month-to-month,$47.40,1.0,East,NONE,0
+C100124,Female,08/05/2021,39.0,One year,$66.50,-999.0,South,NONE,0
+C100125,Female,09/03/2021,49.0,Month-to-month,$61.61,1.0,East,NONE,0
+C100126,Male,01/02/2022,68.0,Two year,$24.57,1.0,East,NONE,0
+C100127,Female,22/05/2022,11.0,Month-to-month,$61.45,3.0,East,NONE,0
+C100128,Female,26/08/2022,40.0,Month-to-month,$59.18,2.0,South,NONE,0
+C100129,Female,15/11/2021,32.0,Month-to-month,$55.99,3.0,South,NONE,0
+C100130,Male,07/05/2021,26.0,month-to-month,$31.18,6.0,East,R1,1
+C100131,Female,06/10/2022,18.0,Two year,$57.71,2.0,West,R3,1
+C100132,Female,18/01/2023,4.0,Month-to-month,$64.18,1.0,West,R3,1
+C100133,Male,03/10/2022,29.0,Month-to-month,$67.10,0.0,South,NONE,0
+C100134,Female,18/06/2021,59.0,One year,$41.65,1.0,South,NONE,0
+C100135,Male,29/03/2022,7.0,One year,$78.00,1.0,South,NONE,0
+C100136,Female,05/06/2023,29.0,Month-to-month,$40.01,2.0,West,R2,1
+C100137,Male,21/10/2022,69.0,One year,$60.40,-999.0,East,NONE,0
+C100138,Male,21/11/2021,68.0,Month-to-month,$91.83,0.0,South,NONE,0
+C100139,Female,10/05/2021,16.0,Two year,$50.76,1.0,West,NONE,0
+C100140,Male,27/01/2022,1.0,Month-to-month,$54.50,1.0,West,R2,1
+C100141,Female,05/01/2023,48.0,One year,$87.07,1.0,East,NONE,0
+C100142,Female,05/09/2021,2.0,One year,$57.11,2.0,West,R1,1
+C100143,Female,23/05/2023,22.0,One year,$58.89,1.0,East,NONE,0
+C100144,Male,20/05/2022,36.0,Month-to-month,$69.55,1.0,North,R1,1
+C100145,Female,22/03/2023,63.0,One year,$86.57,1.0,North,NONE,0
+C100146,Male,06/07/2021,7.0,One year,$19.71,2.0,West,NONE,0
+C100147,Female,01/01/2023,48.0,Month-to-month,$47.98,2.0,unknown,NONE,0
+C100148,Female,30/07/2021,38.0,Month-to-month,$44.30,2.0,South,R2,1
+C100149,Male,31/12/2021,10.0,Two year,$42.71,0.0,South,NONE,0
+C100150,Female,21/06/2021,61.0,One year,$47.44,2.0,East,NONE,0
+C100151,Male,20/04/2023,,Month-to-month,$47.77,2.0,East,NONE,0
+C100152,Female,18/05/2022,35.0,One year,$71.18,1.0,East,NONE,0
+C100153,Female,21/05/2022,68.0,Month-to-month,$46.76,3.0,East,NONE,0
+C100154,Male,02/04/2021,44.0,Month-to-month,$67.51,1.0,East,NONE,0
+C100155,Female,13/07/2021,65.0,Two year,$73.23,3.0,West,NONE,0
+C100156,Female,31/01/2022,69.0,Month-to-month,$50.04,1.0,North,NONE,0
+C100157,Male,04/05/2022,41.0,Month-to-month,$67.68,1.0,North,NONE,0
+C100158,Male,05/04/2021,20.0,Month-to-month,$98.55,0.0,West,NONE,0
+C100159,Female,05/02/2023,11.0,Month-to-month,$71.60,2.0,North,R1,1
+C100160,Male,28/03/2022,40.0,Month-to-month,$51.94,5.0,North,NONE,0
+C100161,Male,03/09/2022,14.0,Month-to-month,$63.67,2.0,South,NONE,0
+C100162,Male,22/01/2021,54.0,Month-to-month,$46.24,1.0,South,NONE,0
+C100163,Female,20/01/2023,66.0,Month-to-month,$70.54,0.0,North,R1,1
+C100164,Female,15/05/2021,18.0,Month-to-month,$82.65,2.0,North,NONE,0
+C100165,Female,01/02/2021,40.0,Month-to-month,$48.24,0.0,East,R3,1
+C100166,Female,12/05/2022,4.0,One year,$60.72,1.0,East,NONE,0
+C100167,Male,23/05/2023,13.0,Two year,$87.75,3.0,North,R1,1
+C100168,Female,14/06/2023,27.0,Month-to-month,$54.83,1.0,North,R1,1
+C100169,Female,11/04/2023,63.0,One year,$68.84,0.0,North,NONE,0
+C100170,Female,26/01/2022,69.0,month-to-month,$44.08,1.0,North,NONE,0
+C100171,Male,29/03/2022,46.0,Month-to-month,$48.26,1.0,unknown,NONE,0
+C100172,Male,07/01/2022,42.0,Month-to-month,$54.53,0.0,West,NONE,0
+C100173,Female,11/04/2023,41.0,Two year,$108.53,2.0,North,NONE,0
+C100174,Male,26/04/2023,5.0,Month-to-month,$56.82,3.0,North,R1,1
+C100175,Female,13/06/2021,27.0,Two year,$54.40,1.0,West,NONE,0
+C100176,Female,25/04/2022,70.0,Month-to-month,$53.74,2.0,South,NONE,0
+C100177,Male,25/11/2021,30.0,One year,$61.69,1.0,South,NONE,0
+C100178,Male,13/11/2022,16.0,Two year,$78.12,2.0,West,R2,1
+C100179,Female,02/06/2021,18.0,Two year,$68.79,3.0,South,NONE,0
+C100180,Male,26/01/2022,51.0,Month-to-month,$106.16,2.0,West,R3,1
+C100181,Female,26/08/2022,3.0,Month-to-month,$69.28,1.0,East,NONE,0
+C100182,Male,03/04/2023,69.0,Month-to-month,$93.95,1.0,North,R2,1
+C100183,Male,06/04/2023,63.0,One year,$70.53,1.0,West,NONE,0
+C100184,Male,18/11/2022,41.0,Month-to-month,$77.11,2.0,West,NONE,0
+C100185,Female,19/04/2023,34.0,Month-to-month,$36.13,0.0,South,NONE,0
+C100186,Male,07/04/2021,55.0,Two year,$62.46,1.0,East,NONE,0
+C100187,Male,13/03/2021,39.0,Month-to-month,$63.62,1.0,North,NONE,0
+C100188,Female,03/01/2022,34.0,Month-to-month,$60.14,1.0,North,R3,1
+C100189,Male,23/11/2022,23.0,Two year,$21.94,0.0,South,NONE,0
+C100190,Male,20/04/2021,32.0,Month-to-month,$82.61,3.0,South,NONE,0
+C100191,male ,18/05/2022,54.0,Month-to-month,$57.26,1.0,West,NONE,0
+C100192,Male,28/03/2023,4.0,Month-to-month,$56.24,2.0,South,R3,1
+C100193,Male,18/07/2021,2.0,Month-to-month,$59.90,1.0,West,R2,1
+C100194,Male,19/12/2021,52.0,Month-to-month,$60.44,4.0,East,NONE,0
+C100195,Female,17/03/2023,27.0,One year,$73.14,4.0,North,NONE,0
+C100196,Female,19/10/2022,58.0,Two year,$39.58,1.0,North,NONE,0
+C100197,Male,21/04/2022,3.0,One year,$46.38,1.0,North,NONE,0
+C100198,Female,07/03/2021,65.0,One year,$70.81,-999.0,West,NONE,0
+C100199,Male,07/02/2021,9.0,Month-to-month,$67.91,3.0,South,R1,1
+C100200,Female,23/03/2022,30.0,One year,$57.47,2.0,South,NONE,0
+C100201,Male,05/12/2021,69.0,One year,$53.52,2.0,South,NONE,0
+C100202,Male,27/02/2021,8.0,One year,$48.31,2.0,East,NONE,0
+C100203,Female,07/09/2022,47.0,Two year,$63.83,2.0,East,NONE,0
+C100204,Male,09/06/2023,52.0,One year,$88.61,0.0,East,NONE,0
+C100205,Female,05/02/2023,31.0,Month-to-month,$43.84,1.0,East,NONE,0
+C100206,FEMALE,08/11/2021,6.0,One year,$95.47,1.0,West,NONE,0
+C100207,Female,29/06/2021,38.0,Month-to-month,$81.88,1.0,East,NONE,0
+C100208,Female,12/11/2021,31.0,Month-to-month,$55.94,2.0,North,NONE,0
+C100209,Female,17/06/2022,62.0,One year,$80.66,2.0,South,NONE,0
+C100210,Female,01/12/2022,49.0,Two year,$35.68,2.0,North,NONE,0
+C100211,Male,19/03/2021,25.0,Month-to-month,$30.37,4.0,South,R2,1
+C100212,Male,29/05/2022,5.0,Month-to-month,$39.20,1.0,East,R1,1
+C100213,Female,01/04/2023,42.0,One year,$56.81,1.0,West,NONE,0
+C100214,Female,11/04/2022,20.0,Month-to-month,$58.49,2.0,West,NONE,0
+C100215,Male,09/01/2021,49.0,Month-to-month,$54.70,2.0,North,NONE,0
+C100216,Female,16/05/2021,62.0,Month-to-month,$66.99,1.0,South,NONE,0
+C100217,Female,24/05/2023,,Month-to-month,$22.30,0.0,North,NONE,0
+C100218,Female,11/07/2022,65.0,month-to-month,$74.91,3.0,South,NONE,0
+C100219,Female,24/05/2022,37.0,One year,$36.61,2.0,North,NONE,0
+C100220,Female,02/06/2022,38.0,Month-to-month,$51.78,2.0,West,NONE,0
+C100221,Male,08/11/2022,55.0,Two year,$56.74,0.0,West,NONE,0
+C100222,Male,20/01/2022,57.0,Two year,$41.88,1.0,West,NONE,0
+C100223,Female,26/08/2022,65.0,Month-to-month,$37.58,1.0,East,NONE,0
+C100224,Female,24/01/2022,71.0,Month-to-month,$44.88,2.0,North,R3,1
+C100225,Female,01/04/2022,11.0,Month-to-month,$64.76,3.0,East,NONE,0
+C100226,Female,03/10/2021,30.0,Two year,$76.80,4.0,North,NONE,0
+C100227,Male,30/01/2022,67.0,Two year,$76.28,2.0,East,NONE,0
+C100228,Female,06/03/2021,22.0,Month-to-month,$45.11,0.0,East,NONE,0
+C100229,Male,07/07/2021,1.0,month-to-month,$49.17,0.0,West,NONE,0
+C100230,Female,20/01/2021,41.0,Month-to-month,$46.59,1.0,South,NONE,0
+C100231,Female,15/09/2021,54.0,Month-to-month,$74.00,0.0,East,NONE,0
+C100232,Female,07/08/2021,53.0,Two year,$24.25,0.0,West,NONE,0
+C100233,Female,26/03/2021,,Month-to-month,$89.77,3.0,South,NONE,0
+C100234,Female,29/05/2023,46.0,Month-to-month,$55.30,2.0,West,NONE,0
+C100235,Female,30/08/2021,10.0,Month-to-month,$49.33,1.0,North,NONE,0
+C100236,Male,08/10/2022,61.0,Month-to-month,$71.79,0.0,West,NONE,0
+C100237,Male,12/08/2022,30.0,One year,$85.65,1.0,South,NONE,0
+C100238,Female,28/03/2021,61.0,Month-to-month,$71.85,-999.0,South,NONE,0
+C100239,Female,12/05/2022,58.0,Month-to-month,$86.05,0.0,North,NONE,0
+C100240,Female,09/07/2022,69.0,Month-to-month,$67.69,2.0,South,NONE,0
+C100241,Male,26/05/2022,2.0,Two year,$89.59,1.0,West,NONE,0
+C100242,Female,22/08/2022,62.0,One year,$89.90,2.0,West,NONE,0
+C100243,Female,22/04/2022,45.0,Month-to-month,$63.01,2.0,West,NONE,0
+C100244,Male,21/02/2023,35.0,Two year,$93.78,1.0,West,NONE,0
+C100245,Female,02/05/2023,57.0,Month-to-month,$68.29,1.0,South,R2,1
+C100246,Male,22/09/2022,68.0,One year,$66.74,3.0,West,NONE,0
+C100247,Female,05/02/2023,37.0,Month-to-month,$46.57,0.0,East,NONE,0
+C100248,Male,17/12/2021,7.0,Two year,$59.22,1.0,North,R2,1
+C100249,Female,26/08/2021,52.0,Month-to-month,$80.55,0.0,South,NONE,0
+C100250,Female,13/03/2023,17.0,Month-to-month,$38.75,2.0,West,R1,1
+C100251,Male,17/05/2022,17.0,One year,$77.99,3.0,East,NONE,0
+C100252,Male,07/06/2023,14.0,Month-to-month,$71.97,2.0,North,NONE,0
+C100253,Female,22/05/2023,15.0,Month-to-month,$70.55,1.0,West,NONE,0
+C100254,Female,13/02/2022,65.0,Month-to-month,$20.87,1.0,West,R1,1
+C100255,Male,29/08/2021,26.0,Month-to-month,$62.94,2.0,South,NONE,0
+C100256,Female,08/07/2021,8.0,Month-to-month,$77.97,2.0,East,R3,1
+C100257,Male,24/09/2022,13.0,Month-to-month,$49.74,1.0,East,NONE,0
+C100258,Male,04/03/2021,29.0,Month-to-month,$66.81,1.0,North,R2,1
+C100259,Male,06/08/2022,25.0,Month-to-month,$17.44,4.0,East,R1,1
+C100260,Female,25/09/2021,23.0,Month-to-month,$78.43,1.0,North,NONE,0
+C100261,Male,26/08/2022,68.0,One year,$51.75,2.0,West,NONE,0
+C100262,Female,27/09/2021,62.0,Month-to-month,$82.43,0.0,North,NONE,0
+C100263,Female,16/05/2022,41.0,Month-to-month,$28.14,1.0,North,NONE,0
+C100264,Male,03/06/2023,71.0,Month-to-month,$78.85,1.0,South,NONE,0
+C100265,Female,29/10/2022,25.0,One year,$60.26,1.0,East,NONE,0
+C100266,Male,09/04/2021,10.0,Month-to-month,$81.15,0.0,North,NONE,0
+C100267,Male,04/12/2021,20.0,Month-to-month,$46.49,0.0,North,R2,1
+C100268,Male,28/04/2022,7.0,One year,$52.63,1.0,West,R2,1
+C100269,Female,24/04/2023,68.0,Month-to-month,$109.85,2.0,East,R1,1
+C100270,Male,25/04/2022,16.0,Two year,$48.40,4.0,North,R2,1
+C100271,Female,26/05/2022,32.0,Two year,$50.88,1.0,West,R3,1
+C100272,Female,16/10/2021,15.0,Month-to-month,$59.47,4.0,West,R3,1
+C100273,Female,01/11/2021,70.0,One year,$44.55,1.0,East,NONE,0
+C100274,Male,11/02/2022,12.0,Month-to-month,$88.81,1.0,North,NONE,0
+C100275,Female,30/07/2022,37.0,Month-to-month,$99.50,5.0,North,R1,1
+C100276,Male,09/11/2022,68.0,Month-to-month,$50.92,1.0,North,NONE,0
+C100277,Female,09/09/2022,38.0,One year,$30.48,1.0,West,NONE,0
+C100278,Female,26/07/2021,,Two year,$88.44,2.0,East,NONE,0
+C100279,Male,08/04/2023,64.0,Month-to-month,$87.17,2.0,East,NONE,0
+C100280,Female,07/09/2022,55.0,One year,$81.43,2.0,East,R1,1
+C100281,Female,27/07/2022,53.0,Month-to-month,$88.13,2.0,East,NONE,0
+C100282,Male,09/02/2023,41.0,Month-to-month,$47.65,2.0,East,NONE,0
+C100283,Male,16/04/2022,42.0,Two year,$61.63,0.0,West,NONE,0
+C100284,Male,24/01/2023,60.0,One year,$37.32,1.0,West,NONE,0
+C100285,Male,14/11/2021,31.0,Month-to-month,$36.64,1.0,East,NONE,0
+C100286,Male,12/05/2023,68.0,Two year,$84.62,3.0,East,NONE,0
+C100287,Female,18/01/2022,63.0,Month-to-month,$51.56,2.0,North,R1,1
+C100288,Female,10/08/2022,27.0,Month-to-month,$110.59,1.0,South,R1,1
+C100289,Male,15/09/2021,30.0,Month-to-month,$66.48,0.0,South,NONE,0
+C100290,Female,17/07/2022,51.0,Two year,$52.19,3.0,West,NONE,0
+C100291,Male,13/07/2022,66.0,Month-to-month,$80.96,4.0,East,NONE,0
+C100292,Male,18/04/2021,7.0,Two year,$101.03,0.0,East,R1,1
+C100293,Female,15/02/2023,5.0,One year,$74.72,2.0,South,NONE,0
+C100294,Female,14/11/2022,,Month-to-month,$40.66,1.0,West,R2,1
+C100295,Male,18/06/2022,31.0,One year,$72.42,1.0,North,R2,1
+C100296,Female,30/09/2022,12.0,Month-to-month,$92.51,1.0,South,NONE,0
+C100297,Male,02/07/2021,37.0,One year,$55.14,4.0,South,NONE,0
+C100298,Male,02/10/2022,39.0,One year,$49.53,3.0,West,NONE,0
+C100299,Male,02/02/2021,68.0,One year,$85.33,1.0,North,NONE,0
+C100300,Female,02/07/2021,53.0,Two year,$67.80,0.0,North,NONE,0
+C100301,Male,02/03/2023,18.0,Month-to-month,$42.95,1.0,North,R1,1
+C100302,Male,11/06/2023,56.0,Two year,$57.41,1.0,East,NONE,0
+C100303,Female,23/09/2021,58.0,Month-to-month,$49.89,3.0,North,NONE,0
+C100304,Female,14/11/2022,49.0,One year,$70.93,1.0,West,NONE,0
+C100305,Male,12/09/2022,49.0,Two year,$67.19,0.0,East,NONE,0
+C100306,Male,20/11/2022,23.0,Two year,$88.01,2.0,North,NONE,0
+C100307,Male,01/05/2023,51.0,Month-to-month,$79.19,2.0,South,R2,1
+C100308,Male,04/10/2021,10.0,Month-to-month,$33.73,1.0,North,R2,1
+C100309,Female,26/04/2023,45.0,Two year,$73.14,2.0,North,NONE,0
+C100310,male ,01/05/2022,66.0,Two year,$82.94,2.0,North,NONE,0
+C100311,Male,15/05/2022,,Month-to-month,$74.12,0.0,East,NONE,0
+C100312,Male,01/03/2022,22.0,Two year,$85.60,1.0,North,NONE,0
+C100313,Male,02/04/2023,24.0,Month-to-month,$54.01,2.0,East,R3,1
+C100314,Female,29/04/2023,44.0,Month-to-month,$45.98,3.0,East,NONE,0
+C100315,Female,29/12/2021,29.0,One year,$83.60,1.0,West,NONE,0
+C100316,Male,03/05/2021,52.0,Month-to-month,$43.69,2.0,North,NONE,0
+C100317,Male,27/04/2023,15.0,Month-to-month,$21.81,0.0,North,NONE,0
+C100318,Male,06/05/2021,12.0,Month-to-month,$85.51,1.0,South,NONE,0
+C100319,Male,03/09/2022,4.0,Month-to-month,$50.52,2.0,East,R2,1
+C100320,Female,11/12/2021,34.0,Month-to-month,$58.88,0.0,North,NONE,0
+C100321,Male,14/03/2021,,Month-to-month,$37.04,1.0,South,R3,1
+C100322,Female,22/05/2023,22.0,One year,$38.49,1.0,East,NONE,0
+C100323,Male,01/01/2023,65.0,One year,$41.87,2.0,South,NONE,0
+C100324,Male,01/11/2021,58.0,One year,$57.79,1.0,West,NONE,0
+C100325,Male,25/05/2021,60.0,Two year,$72.40,4.0,South,NONE,0
+C100326,Male,30/06/2022,43.0,Month-to-month,$19.04,0.0,East,NONE,0
+C100327,Male,17/06/2023,8.0,Month-to-month,$80.04,2.0,East,R1,1
+C100328,Male,31/08/2021,54.0,Month-to-month,$41.36,0.0,North,NONE,0
+C100329,Male,14/02/2021,43.0,Month-to-month,$43.67,1.0,East,NONE,0
+C100330,Male,19/05/2021,65.0,One year,$78.56,4.0,West,R3,1
+C100331,Male,13/11/2022,35.0,Month-to-month,$63.51,2.0,West,R2,1
+C100332,Female,15/04/2023,13.0,month-to-month,$34.27,1.0,North,R1,1
+C100333,Female,18/05/2021,43.0,One year,$101.89,-999.0,East,R1,1
+C100334,Male,13/01/2021,33.0,Month-to-month,$47.79,2.0,East,R2,1
+C100335,male ,02/05/2022,47.0,Month-to-month,$69.95,4.0,South,R1,1
+C100336,Female,29/04/2022,27.0,One year,$69.00,0.0,South,NONE,0
+C100337,Male,01/12/2021,22.0,One year,$93.23,0.0,West,NONE,0
+C100338,Male,26/06/2021,9.0,Month-to-month,$55.89,4.0,South,R3,1
+C100339,Male,27/02/2023,69.0,One year,$85.16,2.0,North,NONE,0
+C100340,Female,22/01/2023,54.0,Month-to-month,$50.16,4.0,West,NONE,0
+C100341,Male,04/09/2021,34.0,Month-to-month,$87.44,4.0,West,NONE,0
+C100342,Male,07/07/2021,17.0,One year,$49.74,3.0,East,NONE,0
+C100343,Male,11/10/2022,45.0,Month-to-month,$57.76,0.0,East,NONE,0
+C100344,Male,08/01/2022,30.0,Month-to-month,$102.92,3.0,West,NONE,0
+C100345,Female,27/04/2023,46.0,One year,$71.34,2.0,South,NONE,0
+C100346,Female,22/02/2023,7.0,One year,$67.20,0.0,West,R1,1
+C100347,Female,27/02/2021,14.0,Month-to-month,$109.84,3.0,West,R1,1
+C100348,Male,15/09/2021,53.0,One year,$72.23,2.0,East,NONE,0
+C100349,Female,05/10/2022,5.0,Month-to-month,$48.68,1.0,North,NONE,0
+C100350,Female,19/02/2021,49.0,Two year,$79.69,3.0,South,NONE,0
+C100351,Male,17/03/2021,30.0,Month-to-month,$41.37,3.0,North,NONE,0
+C100352,Female,21/08/2021,1.0,Month-to-month,$87.57,0.0,South,NONE,0
+C100353,Female,02/12/2022,55.0,Month-to-month,$89.12,1.0,South,NONE,0
+C100354,Female,25/05/2023,50.0,Two year,$53.54,0.0,East,NONE,0
+C100355,Female,11/02/2023,58.0,Month-to-month,$52.44,0.0,East,NONE,0
+C100356,Female,28/07/2021,64.0,One year,$68.53,-999.0,West,NONE,0
+C100357,Female,06/05/2021,52.0,Two year,$65.28,0.0,East,NONE,0
+C100358,Male,11/06/2021,60.0,Two year,$45.45,5.0,East,NONE,0
+C100359,Female,07/03/2023,9.0,Month-to-month,$76.36,-999.0,South,R1,1
+C100360,Male,19/09/2022,66.0,Month-to-month,$24.16,3.0,East,NONE,0
+C100361,Male,30/01/2022,65.0,One year,$56.34,2.0,East,NONE,0
+C100362,Male,04/05/2022,50.0,One year,$56.92,2.0,East,NONE,0
+C100363,Female,05/10/2021,57.0,Month-to-month,$59.53,1.0,West,NONE,0
+C100364,Female,13/10/2022,53.0,Month-to-month,$71.14,0.0,North,NONE,0
+C100365,Female,19/05/2023,600.0,Month-to-month,$40.44,3.0,West,NONE,0
+C100366,Male,08/08/2022,64.0,Month-to-month,$76.77,0.0,West,NONE,0
+C100367,Female,12/12/2021,38.0,One year,$61.40,2.0,unknown,NONE,0
+C100368,Male,13/09/2021,58.0,Month-to-month,$52.00,2.0,East,NONE,0
+C100369,Female,08/07/2021,66.0,Month-to-month,$37.66,2.0,South,NONE,0
+C100370,Female,19/11/2022,22.0,Month-to-month,$41.34,1.0,South,NONE,0
+C100371,Male,24/10/2021,4.0,Month-to-month,$72.21,2.0,South,NONE,0
+C100372,Female,21/02/2022,13.0,Month-to-month,$45.72,0.0,South,NONE,0
+C100373,Female,26/03/2023,3.0,Two year,$66.28,3.0,West,R2,1
+C100374,Male,09/05/2023,31.0,Month-to-month,$86.24,3.0,South,R3,1
+C100375,Male,05/06/2023,2.0,Month-to-month,$85.65,1.0,West,R3,1
+C100376,Male,09/01/2021,19.0,One year,$96.21,0.0,unknown,R1,1
+C100377,Male,14/02/2022,18.0,Month-to-month,$59.07,2.0,West,R2,1
+C100378,Male,19/12/2021,51.0,Month-to-month,$43.30,1.0,West,NONE,0
+C100379,Female,21/03/2022,18.0,Two year,$85.41,2.0,South,NONE,0
+C100380,Male,08/04/2022,68.0,Two year,$71.19,2.0,South,NONE,0
+C100381,Female,23/06/2022,14.0,One year,$87.48,1.0,South,R3,1
+C100382,Male,20/06/2022,69.0,Month-to-month,$65.22,0.0,East,NONE,0
+C100383,Male,26/01/2023,41.0,Month-to-month,$88.91,1.0,South,NONE,0
+C100384,Male,02/08/2022,18.0,Month-to-month,$81.93,1.0,West,R1,1
+C100385,Female,09/01/2021,3.0,Month-to-month,$79.33,1.0,West,NONE,0
+C100386,Male,29/09/2021,22.0,Month-to-month,$75.07,1.0,South,NONE,0
+C100387,Male,18/12/2022,42.0,Month-to-month,$72.95,4.0,West,NONE,0
+C100388,Female,20/11/2022,8.0,One year,$69.66,2.0,East,R1,1
+C100389,Male,26/05/2023,12.0,Month-to-month,$69.52,1.0,East,NONE,0
+C100390,Female,07/05/2022,,Month-to-month,$84.80,1.0,East,R3,1
+C100391,Male,31/12/2021,49.0,Two year,$54.76,0.0,South,NONE,0
+C100392,Male,04/06/2023,7.0,Month-to-month,$99.71,0.0,North,NONE,0
+C100393,Female,30/01/2022,,Month-to-month,$62.88,1.0,East,R1,1
+C100394,Male,22/05/2021,33.0,Month-to-month,$84.71,1.0,South,R3,1
+C100395,Male,12/05/2023,23.0,One year,$63.20,-999.0,South,R3,1
+C100396,Female,29/12/2021,41.0,One year,$60.07,1.0,South,NONE,0
+C100397,Female,02/01/2022,67.0,Month-to-month,$105.64,3.0,East,NONE,0
+C100398,Male,17/11/2022,61.0,One year,$58.81,1.0,West,NONE,0
+C100399,Male,06/12/2021,39.0,Month-to-month,$39.46,0.0,North,NONE,0
+C100400,Female,05/03/2023,46.0,Month-to-month,$50.72,1.0,East,NONE,0
+C100401,Male,13/02/2023,58.0,One year,$58.66,2.0,North,NONE,0
+C100402,Female,15/06/2021,32.0,Two year,$108.10,0.0,South,NONE,0
+C100403,Male,02/03/2022,47.0,Two year,$69.14,1.0,South,NONE,0
+C100404,Male,13/03/2021,16.0,One year,$83.69,1.0,East,NONE,0
+C100405,Male,06/08/2022,,Month-to-month,$44.97,1.0,South,NONE,0
+C100406,Male,12/01/2022,17.0,Month-to-month,$72.05,1.0,West,NONE,0
+C100407,Female,15/09/2021,14.0,Two year,$78.43,1.0,North,R3,1
+C100408,Female,23/01/2021,55.0,Month-to-month,$101.03,1.0,North,NONE,0
+C100409,Female,05/09/2022,41.0,month-to-month,$51.07,1.0,West,NONE,0
+C100410,Male,20/02/2021,27.0,One year,$77.07,1.0,South,NONE,0
+C100411,Female,28/11/2021,3.0,Two year,$71.05,1.0,East,NONE,0
+C100412,Female,13/04/2022,17.0,One year,$44.57,1.0,South,NONE,0
+C100413,Male,07/12/2022,57.0,Month-to-month,$64.61,1.0,South,NONE,0
+C100414,Female,19/10/2021,34.0,Month-to-month,$59.73,2.0,North,R1,1
+C100415,Female,20/03/2022,69.0,Month-to-month,$18.49,2.0,West,NONE,0
+C100416,Male,29/11/2022,64.0,Two year,$76.97,0.0,South,NONE,0
+C100417,Male,08/04/2023,61.0,Two year,$75.80,2.0,North,NONE,0
+C100418,Female,21/01/2023,2.0,Month-to-month,$56.22,0.0,West,R1,1
+C100419,Male,08/05/2022,4.0,Two year,$38.23,4.0,South,R1,1
+C100420,Female,01/06/2021,42.0,Month-to-month,$94.60,5.0,North,R1,1
+C100421,Female,11/02/2023,25.0,month-to-month,$70.32,0.0,West,NONE,0
+C100422,Male,03/12/2022,60.0,Month-to-month,$85.33,1.0,North,NONE,0
+C100423,Male,01/02/2022,23.0,Month-to-month,$93.21,3.0,West,R2,1
+C100424,Male,04/10/2022,11.0,Month-to-month,$54.58,0.0,West,NONE,0
+C100425,Male,26/08/2022,9.0,Month-to-month,$81.24,1.0,West,R2,1
+C100426,Male,12/05/2021,22.0,One year,$60.18,0.0,South,NONE,0
+C100427,Female,29/08/2021,45.0,Month-to-month,$63.75,0.0,North,NONE,0
+C100428,Female,13/02/2023,9.0,Two year,$63.29,2.0,North,NONE,0
+C100429,Male,12/06/2022,57.0,Two year,$64.97,1.0,East,NONE,0
+C100430,male ,26/02/2021,22.0,Month-to-month,$87.28,2.0,South,NONE,0
+C100431,Female,20/08/2022,23.0,Month-to-month,$67.48,2.0,North,R3,1
+C100432,Male,09/12/2021,48.0,Two year,$61.93,3.0,East,NONE,0
+C100433,Male,21/06/2021,62.0,Month-to-month,$59.47,0.0,North,NONE,0
+C100434,Female,20/05/2021,31.0,Month-to-month,$71.83,3.0,West,NONE,0
+C100435,Male,05/05/2022,57.0,Month-to-month,$47.10,2.0,West,NONE,0
+C100436,Female,09/10/2021,22.0,Two year,$54.95,4.0,East,NONE,0
+C100437,Male,10/04/2023,10.0,One year,$63.95,2.0,North,R3,1
+C100438,Male,28/09/2021,59.0,Month-to-month,$53.68,1.0,East,NONE,0
+C100439,Male,01/07/2021,55.0,Month-to-month,$62.63,3.0,North,R3,1
+C100440,Female,06/03/2021,54.0,Month-to-month,$52.78,5.0,North,NONE,0
+C100441,Male,16/03/2022,63.0,Month-to-month,$105.08,1.0,North,NONE,0
+C100442,Female,24/07/2021,36.0,Two year,$91.58,3.0,North,NONE,0
+C100443,Male,24/01/2023,15.0,Two year,$74.00,0.0,East,NONE,0
+C100444,Male,30/08/2022,42.0,Month-to-month,$63.93,2.0,West,NONE,0
+C100445,Male,19/01/2022,41.0,Month-to-month,$108.82,1.0,East,R2,1
+C100446,Female,19/05/2023,28.0,Month-to-month,$71.46,2.0,North,NONE,0
+C100447,Male,27/01/2021,46.0,Two year,$63.26,2.0,North,NONE,0
+C100448,Male,13/06/2021,19.0,One year,$71.06,0.0,East,R2,1
+C100449,Male,18/04/2022,,One year,$71.12,1.0,South,NONE,0
+C100450,Female,16/05/2021,57.0,One year,$93.21,1.0,South,NONE,0
+C100451,Female,21/02/2022,7.0,Month-to-month,$64.62,1.0,West,R1,1
+C100452,Male,11/02/2021,33.0,Two year,$106.99,2.0,West,R3,1
+C100453,Female,15/04/2023,47.0,Month-to-month,$47.36,1.0,North,R2,1
+C100454,Female,13/12/2022,4.0,One year,$78.88,1.0,North,NONE,0
+C100455,Female,21/08/2022,45.0,Month-to-month,$44.96,1.0,North,R3,1
+C100456,Female,13/06/2023,65.0,Month-to-month,$101.34,2.0,East,NONE,0
+C100457,Male,30/11/2022,59.0,Two year,$58.39,1.0,East,NONE,0
+C100458,Male,01/10/2021,49.0,Month-to-month,$63.84,1.0,West,R3,1
+C100459,Female,28/11/2021,58.0,Month-to-month,$83.48,2.0,North,NONE,0
+C100460,Female,06/07/2022,26.0,Month-to-month,$90.11,3.0,East,R3,1
+C100461,Female,18/03/2023,24.0,One year,$42.76,1.0,East,NONE,0
+C100462,Male,24/10/2021,6.0,Month-to-month,$58.08,2.0,East,R1,1
+C100463,Female,16/01/2023,52.0,Month-to-month,$37.10,4.0,South,NONE,0
+C100464,Female,07/05/2023,23.0,Month-to-month,$67.75,2.0,North,NONE,0
+C100465,Male,23/03/2021,62.0,Month-to-month,$62.97,2.0,North,NONE,0
+C100466,Male,07/10/2021,34.0,Month-to-month,$58.02,0.0,West,NONE,0
+C100467,Male,18/08/2022,64.0,Month-to-month,$51.31,1.0,East,NONE,0
+C100468,Female,04/12/2021,10.0,Month-to-month,$57.28,1.0,West,NONE,0
+C100469,Male,26/03/2023,12.0,One year,$50.07,3.0,West,NONE,0
+C100470,Female,23/03/2022,25.0,Month-to-month,$75.58,0.0,West,NONE,0
+C100471,Male,09/08/2022,2.0,Two year,$95.32,3.0,South,R1,1
+C100472,Female,01/09/2021,35.0,Two year,$26.39,2.0,South,NONE,0
+C100473,Female,25/05/2023,47.0,Month-to-month,$62.68,0.0,North,NONE,0
+C100474,Male,07/04/2022,47.0,Month-to-month,$56.64,1.0,North,NONE,0
+C100475,Male,23/08/2021,16.0,Two year,$74.85,1.0,West,R3,1
+C100476,Male,10/03/2023,12.0,Month-to-month,$45.96,1.0,North,R1,1
+C100477,Female,14/06/2022,41.0,Two year,$62.07,1.0,North,NONE,0
+C100478,Male,24/01/2022,45.0,Month-to-month,$44.21,2.0,West,NONE,0
+C100479,Female,26/04/2022,68.0,One year,$78.93,3.0,North,NONE,0
+C100480,Male,12/09/2021,,Month-to-month,$66.99,0.0,North,NONE,0
+C100481,Female,23/09/2021,27.0,One year,$61.77,0.0,South,NONE,0
+C100482,Female,23/07/2021,12.0,Two year,$72.40,3.0,West,R1,1
+C100483,Male,05/12/2022,18.0,Month-to-month,$60.07,0.0,North,R2,1
+C100484,Male,21/11/2021,63.0,Two year,$33.92,1.0,East,NONE,0
+C100485,Male,24/01/2022,33.0,Month-to-month,$76.91,2.0,North,R1,1
+C100486,Female,19/10/2022,71.0,Month-to-month,$70.77,2.0,West,NONE,0
+C100487,Female,08/08/2022,47.0,Month-to-month,$61.92,1.0,West,NONE,0
+C100488,Female,09/07/2021,43.0,Month-to-month,$84.70,2.0,East,NONE,0
+C100489,Male,05/12/2022,8.0,Month-to-month,$89.37,0.0,North,R1,1
+C100490,Male,01/06/2023,42.0,One year,$43.15,0.0,West,NONE,0
+C100491,Male,17/10/2022,28.0,Month-to-month,$49.38,2.0,West,NONE,0
+C100492,male ,03/11/2022,60.0,One year,$95.95,2.0,South,NONE,0
+C100493,Female,01/04/2021,10.0,Two year,$93.38,1.0,East,R2,1
+C100494,Female,25/12/2021,14.0,Two year,$50.23,1.0,South,NONE,0
+C100495,Female,19/02/2021,48.0,Two year,$41.39,1.0,North,NONE,0
+C100496,Female,17/04/2021,49.0,Two year,$52.25,2.0,South,NONE,0
+C100497,Female,09/01/2023,59.0,Month-to-month,$55.04,1.0,North,NONE,0
+C100498,Female,30/05/2021,38.0,Two year,$33.32,1.0,East,NONE,0
+C100499,Female,09/08/2022,27.0,Month-to-month,$65.62,1.0,East,NONE,0
+C100500,Female,20/09/2021,22.0,Two year,$39.40,5.0,East,NONE,0
+C100501,Female,14/05/2021,27.0,Two year,$40.79,2.0,East,R1,1
+C100502,Male,13/11/2022,48.0,One year,$83.32,2.0,South,NONE,0
+C100503,Male,28/04/2021,39.0,Month-to-month,$51.34,4.0,North,NONE,0
+C100504,Female,06/04/2023,22.0,Month-to-month,$63.57,0.0,North,R1,1
+C100505,Male,24/03/2022,16.0,Month-to-month,$77.58,0.0,South,R3,1
+C100506,Male,26/05/2023,51.0,Month-to-month,$81.26,2.0,South,R2,1
+C100507,Female,10/06/2021,,Month-to-month,$58.26,0.0,West,R1,1
+C100508,Female,26/01/2023,15.0,Month-to-month,$65.88,2.0,East,R2,1
+C100509,Male,18/04/2023,24.0,Two year,$48.49,3.0,East,NONE,0
+C100510,Female,13/02/2023,61.0,Two year,$99.95,1.0,South,NONE,0
+C100511,Female,21/07/2021,33.0,Month-to-month,$78.00,1.0,East,NONE,0
+C100512,Male,04/03/2022,43.0,Month-to-month,$42.94,1.0,South,NONE,0
+C100513,Male,30/04/2023,6.0,Month-to-month,$65.08,1.0,West,R3,1
+C100514,Female,25/02/2021,25.0,Month-to-month,$79.27,2.0,North,NONE,0
+C100515,Male,07/10/2022,54.0,Month-to-month,$74.59,1.0,North,NONE,0
+C100516,Male,05/04/2022,55.0,One year,$101.58,0.0,West,NONE,0
+C100517,Female,16/05/2022,42.0,Month-to-month,$92.45,1.0,South,NONE,0
+C100518,Male,15/04/2022,63.0,Month-to-month,$54.21,0.0,East,NONE,0
+C100519,Male,28/08/2022,22.0,Month-to-month,$63.22,2.0,West,NONE,0
+C100520,Female,03/12/2022,12.0,One year,$39.37,2.0,West,NONE,0
+C100521,Female,15/09/2022,6.0,Month-to-month,$69.99,1.0,South,NONE,0
+C100522,Female,05/02/2021,15.0,Month-to-month,$68.02,2.0,South,R3,1
+C100523,Male,14/09/2021,55.0,Month-to-month,$119.07,0.0,South,NONE,0
+C100524,Female,07/06/2022,65.0,Two year,$66.95,3.0,North,NONE,0
+C100525,Female,16/03/2022,,Month-to-month,$23.13,2.0,West,R2,1
+C100526,Female,11/05/2022,36.0,One year,$51.56,1.0,West,NONE,0
+C100527,Male,01/03/2021,10.0,Month-to-month,$67.25,2.0,West,R3,1
+C100528,Male,11/05/2022,60.0,Two year,$39.88,1.0,South,NONE,0
+C100529,FEMALE,13/02/2021,10.0,Month-to-month,$47.66,1.0,West,NONE,0
+C100530,Female,02/04/2021,46.0,Month-to-month,$57.69,1.0,West,R2,1
+C100531,Female,30/04/2023,6.0,Two year,$71.84,0.0,West,R1,1
+C100532,Male,26/12/2022,53.0,One year,$61.69,2.0,East,NONE,0
+C100533,Male,05/02/2023,65.0,Month-to-month,$47.22,1.0,South,NONE,0
+C100534,Female,06/07/2021,52.0,Month-to-month,$80.75,1.0,South,NONE,0
+C100535,Male,10/11/2022,20.0,Two year,$54.21,2.0,East,NONE,0
+C100536,Male,05/01/2021,60.0,Month-to-month,$55.01,1.0,South,NONE,0
+C100537,Male,04/04/2021,22.0,Month-to-month,$37.41,0.0,North,NONE,0
+C100538,Male,03/07/2022,54.0,Two year,$49.28,1.0,South,NONE,0
+C100539,Male,16/07/2022,60.0,Month-to-month,$78.04,0.0,South,NONE,0
+C100540,Female,18/02/2021,35.0,Month-to-month,$32.65,2.0,North,NONE,0
+C100541,Female,06/10/2022,45.0,Month-to-month,$63.58,2.0,North,NONE,0
+C100542,FEMALE,09/03/2023,61.0,Month-to-month,$79.35,2.0,West,NONE,0
+C100543,Female,23/01/2022,14.0,Month-to-month,$57.46,1.0,East,NONE,0
+C100544,Female,25/05/2022,2.0,One year,$69.80,1.0,South,NONE,0
+C100545,Female,07/12/2021,31.0,Month-to-month,$42.66,1.0,West,NONE,0
+C100546,Male,06/04/2023,13.0,Month-to-month,$91.21,1.0,East,R1,1
+C100547,Female,16/10/2022,63.0,Two year,$87.02,2.0,West,NONE,0
+C100548,Female,25/08/2022,62.0,Two year,$69.71,1.0,North,NONE,0
+C100549,Female,10/01/2021,27.0,One year,$29.90,1.0,South,NONE,0
+C100550,Female,25/08/2022,22.0,Month-to-month,$44.08,0.0,North,R1,1
+C100551,Male,28/02/2022,51.0,Month-to-month,$84.53,1.0,East,NONE,0
+C100552,Female,26/09/2022,33.0,One year,$99.26,0.0,West,NONE,0
+C100553,Male,19/08/2021,7.0,Month-to-month,$70.93,0.0,South,NONE,0
+C100554,Female,01/05/2021,48.0,month-to-month,$89.95,2.0,South,NONE,0
+C100555,Female,04/02/2022,52.0,Month-to-month,$52.84,3.0,West,NONE,0
+C100556,Female,01/03/2022,5.0,Month-to-month,$61.21,1.0,North,NONE,0
+C100557,Female,13/05/2022,56.0,Month-to-month,$65.02,4.0,South,R2,1
+C100558,Male,05/02/2021,38.0,One year,$73.46,0.0,South,NONE,0
+C100559,Male,14/01/2022,59.0,One year,$34.42,2.0,North,NONE,0
+C100560,Female,17/08/2022,61.0,One year,$83.81,0.0,South,NONE,0
+C100561,Female,01/03/2023,48.0,Month-to-month,$91.45,0.0,South,NONE,0
+C100562,Female,16/04/2021,24.0,Two year,$42.03,1.0,West,NONE,0
+C100563,Female,05/03/2023,27.0,One year,$37.89,2.0,North,R1,1
+C100564,Male,16/10/2021,52.0,Month-to-month,$72.01,1.0,North,NONE,0
+C100565,Male,15/11/2022,5.0,Month-to-month,$51.91,1.0,South,NONE,0
+C100566,FEMALE,22/03/2021,17.0,One year,$17.58,1.0,North,NONE,0
+C100567,male ,17/12/2022,37.0,Month-to-month,$81.17,0.0,South,NONE,0
+C100568,Female,29/05/2023,67.0,One year,$68.11,1.0,West,NONE,0
+C100569,Female,27/03/2022,54.0,One year,$55.47,1.0,South,NONE,0
+C100570,Male,25/06/2022,58.0,Month-to-month,$107.27,3.0,East,NONE,0
+C100571,Female,01/09/2021,14.0,Two year,$67.78,2.0,East,NONE,0
+C100572,Female,20/05/2021,20.0,Month-to-month,$49.93,0.0,East,NONE,0
+C100573,Female,05/01/2023,19.0,Month-to-month,$67.02,1.0,West,NONE,0
+C100574,Female,03/04/2023,54.0,Month-to-month,$44.20,0.0,East,NONE,0
+C100575,Male,15/04/2021,39.0,Two year,$49.77,3.0,West,NONE,0
+C100576,Female,27/11/2022,15.0,Month-to-month,$72.73,1.0,West,R1,1
+C100577,Male,19/06/2022,54.0,One year,$53.92,0.0,East,NONE,0
+C100578,Female,29/11/2022,,Month-to-month,$55.98,2.0,South,NONE,0
+C100579,Male,25/07/2022,64.0,Two year,$98.38,1.0,South,NONE,0
+C100580,Male,20/04/2023,40.0,Two year,$82.19,0.0,North,NONE,0
+C100581,Male,09/04/2021,9.0,Month-to-month,$81.06,2.0,North,R3,1
+C100582,Male,20/01/2021,64.0,Two year,$75.58,2.0,North,NONE,0
+C100583,Female,03/07/2021,14.0,One year,$74.68,3.0,East,NONE,0
+C100584,Male,30/03/2021,4.0,Month-to-month,$94.13,1.0,North,NONE,0
+C100585,Male,28/08/2022,57.0,Month-to-month,$64.61,2.0,North,NONE,0
+C100586,Male,06/05/2022,32.0,Month-to-month,$102.11,1.0,North,NONE,0
+C100587,Female,11/02/2023,600.0,Month-to-month,$45.97,4.0,North,NONE,0
+C100588,Male,30/03/2023,10.0,Month-to-month,$59.90,1.0,West,NONE,0
+C100589,Male,18/12/2021,52.0,Month-to-month,$37.43,2.0,East,NONE,0
+C100590,Female,08/01/2023,29.0,Month-to-month,$58.12,1.0,East,NONE,0
+C100591,Female,24/04/2022,71.0,One year,$75.37,0.0,North,NONE,0
+C100592,Female,03/02/2023,46.0,Two year,$94.02,1.0,East,NONE,0
+C100593,Male,30/09/2022,67.0,Two year,$51.73,3.0,West,NONE,0
+C100594,Female,02/03/2022,57.0,Month-to-month,$65.11,2.0,South,NONE,0
+C100595,Female,08/06/2022,60.0,One year,$57.82,1.0,East,NONE,0
+C100596,Female,21/07/2021,7.0,Month-to-month,$50.23,1.0,South,NONE,0
+C100597,Female,21/02/2022,,Month-to-month,$41.21,1.0,East,NONE,0
+C100598,Male,04/02/2021,43.0,Two year,$66.21,2.0,East,NONE,0
+C100599,Female,29/07/2022,29.0,Month-to-month,$30.36,2.0,West,NONE,0
+C100600,Female,17/03/2021,23.0,Two year,$67.21,3.0,South,R3,1
+C100601,Male,01/10/2022,46.0,One year,$65.42,0.0,North,R1,1
+C100602,Female,02/04/2023,15.0,Month-to-month,$51.84,3.0,West,NONE,0
+C100603,Male,22/12/2022,14.0,One year,$44.78,1.0,South,NONE,0
+C100604,Female,17/12/2021,63.0,Month-to-month,$37.31,1.0,West,NONE,0
+C100605,Male,20/05/2022,54.0,Two year,$102.43,0.0,East,NONE,0
+C100606,Male,30/07/2022,42.0,Month-to-month,$38.16,1.0,South,NONE,0
+C100607,Female,18/08/2022,54.0,Month-to-month,$96.15,3.0,West,NONE,0
+C100608,Female,27/01/2022,23.0,One year,$77.00,3.0,North,NONE,0
+C100609,Female,25/06/2021,52.0,Month-to-month,$57.72,0.0,North,NONE,0
+C100610,Male,01/06/2021,15.0,Month-to-month,$41.86,0.0,South,R2,1
+C100611,Female,26/05/2021,,Month-to-month,$85.85,1.0,East,NONE,0
+C100612,Female,21/01/2021,11.0,Month-to-month,$99.59,2.0,West,NONE,0
+C100613,Female,30/12/2022,27.0,Month-to-month,$46.32,3.0,West,NONE,0
+C100614,Male,16/01/2022,25.0,One year,$59.03,3.0,East,R2,1
+C100615,Male,21/07/2021,30.0,Two year,$86.03,2.0,North,R2,1
+C100616,Male,23/01/2023,34.0,Month-to-month,$71.72,0.0,East,NONE,0
+C100617,Female,29/01/2022,3.0,One year,$105.00,0.0,East,R1,1
+C100618,Male,19/11/2022,25.0,Two year,$53.60,0.0,West,NONE,0
+C100619,Female,08/03/2023,60.0,Month-to-month,$75.85,1.0,East,NONE,0
+C100620,Female,26/10/2021,31.0,One year,$39.98,1.0,West,NONE,0
+C100621,Female,13/05/2021,39.0,Month-to-month,$106.92,2.0,South,R3,1
+C100622,Male,03/05/2021,8.0,Two year,$50.39,0.0,South,NONE,0
+C100623,Female,03/09/2022,28.0,One year,$20.84,0.0,East,NONE,0
+C100624,Male,03/07/2022,69.0,Two year,$62.48,1.0,North,NONE,0
+C100625,Male,12/08/2021,39.0,One year,$62.21,2.0,West,NONE,0
+C100626,male ,05/08/2022,2.0,Two year,$103.31,1.0,East,NONE,0
+C100627,Female,18/07/2022,52.0,Month-to-month,$58.22,5.0,South,R3,1
+C100628,Male,08/03/2023,55.0,One year,$64.75,1.0,South,NONE,0
+C100629,Female,05/01/2023,28.0,Month-to-month,$76.87,2.0,South,NONE,0
+C100630,Male,14/10/2021,3.0,Month-to-month,$96.73,0.0,North,R3,1
+C100631,Female,09/01/2023,59.0,Month-to-month,$63.74,1.0,East,NONE,0
+C100632,Female,15/07/2022,18.0,One year,$85.79,1.0,West,NONE,0
+C100633,Male,01/12/2022,66.0,One year,$75.36,1.0,North,NONE,0
+C100634,Male,08/04/2023,26.0,Two year,$59.08,1.0,West,R1,1
+C100635,Female,12/04/2022,28.0,Month-to-month,$66.55,1.0,West,NONE,0
+C100636,Male,14/04/2021,57.0,Month-to-month,$65.57,2.0,North,R1,1
+C100637,Female,05/05/2022,10.0,Month-to-month,$46.68,1.0,North,NONE,0
+C100638,Female,13/03/2023,600.0,Two year,$89.27,0.0,East,NONE,0
+C100639,Female,04/06/2021,54.0,Month-to-month,$37.29,-999.0,West,NONE,0
+C100640,Female,07/08/2021,66.0,Month-to-month,$88.42,1.0,South,NONE,0
+C100641,Male,16/04/2021,71.0,One year,$84.09,2.0,West,NONE,0
+C100642,Male,07/01/2023,10.0,One year,$63.14,1.0,West,NONE,0
+C100643,Female,05/11/2022,11.0,Month-to-month,$49.69,1.0,West,R3,1
+C100644,Female,28/12/2021,25.0,Month-to-month,$60.47,1.0,West,R1,1
+C100645,Male,17/02/2021,51.0,Month-to-month,$74.46,0.0,West,NONE,0
+C100646,FEMALE,20/04/2023,65.0,Two year,$79.86,2.0,North,R3,1
+C100647,Male,20/04/2023,59.0,One year,$70.74,1.0,East,NONE,0
+C100648,Male,23/09/2021,27.0,Month-to-month,$84.84,1.0,North,R2,1
+C100649,Female,17/06/2021,66.0,Month-to-month,$53.85,1.0,South,NONE,0
+C100650,Male,09/03/2023,19.0,month-to-month,$69.69,2.0,North,R1,1
+C100651,Female,11/10/2022,9.0,One year,$33.63,2.0,East,NONE,0
+C100652,Female,06/12/2021,31.0,One year,$80.27,1.0,East,NONE,0
+C100653,Male,07/02/2022,7.0,Two year,$68.06,2.0,East,NONE,0
+C100654,Male,21/08/2022,49.0,Month-to-month,$56.69,2.0,unknown,R3,1
+C100655,Female,06/07/2022,71.0,Month-to-month,$88.23,3.0,North,NONE,0
+C100656,Male,17/05/2021,8.0,One year,$78.83,3.0,North,NONE,0
+C100657,Female,12/11/2022,9.0,Two year,$15.00,0.0,West,NONE,0
+C100658,Female,02/08/2021,13.0,One year,$65.80,0.0,East,R3,1
+C100659,Male,24/09/2021,13.0,Month-to-month,$35.90,1.0,South,NONE,0
+C100660,Male,25/01/2023,38.0,Two year,$86.33,3.0,South,NONE,0
+C100661,Male,13/01/2023,41.0,Month-to-month,$114.78,1.0,East,NONE,0
+C100662,Male,02/10/2022,68.0,month-to-month,$54.63,1.0,South,NONE,0
+C100663,Female,11/11/2022,32.0,Month-to-month,$66.49,1.0,South,R3,1
+C100664,Male,05/07/2021,66.0,Month-to-month,$59.98,0.0,South,NONE,0
+C100665,Female,07/06/2022,54.0,Two year,$72.02,2.0,South,NONE,0
+C100666,Female,20/03/2021,61.0,Month-to-month,$77.89,0.0,West,NONE,0
+C100667,Male,01/06/2022,14.0,Two year,$90.74,1.0,West,R1,1
+C100668,Male,09/11/2022,33.0,One year,$45.25,1.0,East,NONE,0
+C100669,Female,12/12/2021,65.0,Month-to-month,$96.43,1.0,West,NONE,0
+C100670,Female,12/07/2022,54.0,Month-to-month,$46.37,5.0,North,NONE,0
+C100671,Female,23/05/2023,16.0,One year,$70.54,1.0,North,NONE,0
+C100672,Male,16/09/2021,61.0,Month-to-month,$88.17,0.0,North,NONE,0
+C100673,Male,15/12/2021,55.0,Two year,$79.26,0.0,West,NONE,0
+C100674,Female,16/02/2022,11.0,Two year,$46.23,0.0,West,NONE,0
+C100675,Male,05/08/2021,5.0,Month-to-month,$50.96,1.0,West,R3,1
+C100676,Female,08/04/2022,19.0,Month-to-month,$55.75,1.0,North,NONE,0
+C100677,Male,18/05/2022,34.0,Two year,$63.98,0.0,East,NONE,0
+C100678,Male,15/01/2022,11.0,Month-to-month,$87.94,1.0,North,NONE,0
+C100679,Female,09/04/2023,3.0,Month-to-month,$39.16,1.0,East,R3,1
+C100680,Male,11/03/2023,8.0,Month-to-month,$74.33,1.0,South,R2,1
+C100681,Female,14/04/2023,23.0,Month-to-month,$77.20,2.0,South,R1,1
+C100682,Male,20/05/2022,28.0,Month-to-month,$76.17,2.0,North,NONE,0
+C100683,Male,05/06/2022,23.0,One year,$74.33,0.0,East,NONE,0
+C100684,Female,22/03/2021,32.0,Two year,$95.37,2.0,East,R1,1
+C100685,Female,19/12/2021,52.0,Two year,$74.76,2.0,South,NONE,0
+C100686,Female,05/11/2021,18.0,Month-to-month,$82.14,2.0,North,R2,1
+C100687,Female,04/11/2022,33.0,Month-to-month,$76.27,0.0,West,R2,1
+C100688,Female,17/12/2022,52.0,Month-to-month,$100.86,1.0,South,NONE,0
+C100689,Male,19/05/2022,5.0,Two year,$27.00,1.0,East,NONE,0
+C100690,Male,21/01/2021,67.0,Month-to-month,$90.64,3.0,unknown,R2,1
+C100691,Male,11/01/2023,71.0,Month-to-month,$59.78,1.0,South,NONE,0
+C100692,Male,07/04/2022,21.0,Two year,$59.39,1.0,South,NONE,0
+C100693,Male,20/01/2023,64.0,Month-to-month,$45.61,1.0,West,NONE,0
+C100694,Male,16/10/2021,18.0,Month-to-month,$27.63,1.0,South,R3,1
+C100695,Male,25/09/2022,66.0,One year,$57.36,0.0,West,NONE,0
+C100696,Male,12/11/2022,47.0,Month-to-month,$51.25,0.0,West,NONE,0
+C100697,Male,26/05/2023,18.0,Two year,$74.88,2.0,North,NONE,0
+C100698,Male,06/04/2023,5.0,Month-to-month,$35.55,2.0,East,NONE,0
+C100699,Male,07/08/2022,28.0,Month-to-month,$93.63,2.0,North,NONE,0
+C100700,Male,15/03/2021,53.0,Month-to-month,$70.44,1.0,North,NONE,0
+C100701,Female,28/05/2023,17.0,One year,$60.04,4.0,North,R1,1
+C100702,Male,28/08/2021,37.0,Month-to-month,$50.81,1.0,South,R1,1
+C100703,Female,10/08/2022,9.0,Two year,$49.26,1.0,West,NONE,0
+C100704,Female,31/12/2021,31.0,Two year,$42.40,1.0,North,NONE,0
+C100705,Male,16/07/2021,3.0,Two year,$54.11,0.0,North,NONE,0
+C100706,Male,25/03/2023,71.0,Month-to-month,$65.12,2.0,South,NONE,0
+C100707,Female,19/07/2022,36.0,Month-to-month,$61.45,2.0,South,R1,1
+C100708,Female,07/11/2021,60.0,Month-to-month,$36.71,2.0,North,NONE,0
+C100709,Female,22/11/2022,600.0,Two year,$59.68,2.0,East,NONE,0
+C100710,Female,28/05/2023,600.0,One year,$47.14,0.0,North,R3,1
+C100711,Female,16/01/2022,13.0,Month-to-month,$68.20,1.0,South,NONE,0
+C100712,Male,01/11/2021,41.0,One year,$102.29,3.0,West,R3,1
+C100713,Female,01/06/2021,62.0,Two year,$77.50,1.0,South,NONE,0
+C100714,Female,08/11/2021,44.0,Two year,$58.74,2.0,South,NONE,0
+C100715,Female,13/11/2021,35.0,One year,$32.50,1.0,unknown,NONE,0
+C100716,Male,11/04/2023,67.0,Two year,$36.71,1.0,North,NONE,0
+C100717,Female,05/12/2022,600.0,Two year,$31.27,2.0,North,NONE,0
+C100718,male ,11/01/2022,12.0,Month-to-month,$79.52,0.0,East,NONE,0
+C100719,Female,06/07/2021,48.0,Month-to-month,$49.70,1.0,East,NONE,0
+C100720,Male,11/09/2022,61.0,One year,$66.25,2.0,South,NONE,0
+C100721,Female,11/01/2021,19.0,Month-to-month,$52.56,2.0,North,R3,1
+C100722,Male,13/07/2022,19.0,Month-to-month,$66.82,0.0,North,NONE,0
+C100723,Female,03/03/2023,38.0,Two year,$93.03,3.0,West,NONE,0
+C100724,Female,03/02/2022,56.0,One year,$51.30,1.0,East,NONE,0
+C100725,Male,25/05/2023,21.0,Month-to-month,$58.18,2.0,North,NONE,0
+C100726,male ,06/10/2022,59.0,Two year,$48.87,2.0,West,NONE,0
+C100727,Male,22/02/2023,37.0,Month-to-month,$82.49,1.0,South,NONE,0
+C100728,Female,01/12/2021,51.0,Two year,$44.49,0.0,South,NONE,0
+C100729,Male,23/12/2022,45.0,Two year,$42.34,2.0,North,NONE,0
+C100730,Male,03/01/2022,35.0,Month-to-month,$37.25,2.0,South,NONE,0
+C100731,Female,19/10/2022,39.0,Month-to-month,$36.83,3.0,West,R3,1
+C100732,Female,07/12/2021,71.0,Month-to-month,$74.42,1.0,North,NONE,0
+C100733,Female,12/05/2022,29.0,Two year,$116.38,2.0,West,NONE,0
+C100734,Female,02/02/2021,68.0,Month-to-month,$45.09,1.0,West,NONE,0
+C100735,Male,10/08/2022,57.0,Month-to-month,$84.03,1.0,North,NONE,0
+C100736,Male,01/04/2023,13.0,Two year,$70.02,0.0,North,NONE,0
+C100737,Male,03/11/2022,63.0,One year,$42.96,2.0,North,NONE,0
+C100738,Female,11/09/2021,28.0,One year,$59.47,3.0,East,R3,1
+C100739,Male,23/10/2021,13.0,One year,$60.34,1.0,North,NONE,0
+C100740,Male,22/05/2023,18.0,Month-to-month,$51.19,3.0,North,R1,1
+C100741,Female,04/07/2021,10.0,Month-to-month,$103.61,2.0,East,R2,1
+C100742,Female,25/08/2022,25.0,Month-to-month,$26.88,3.0,West,NONE,0
+C100743,Female,17/09/2022,,Month-to-month,$72.62,1.0,East,NONE,0
+C100744,male ,01/08/2022,39.0,Month-to-month,$71.63,0.0,East,R3,1
+C100745,Female,28/06/2022,70.0,One year,$53.41,2.0,unknown,NONE,0
+C100746,Male,01/06/2023,69.0,One year,$67.99,1.0,South,NONE,0
+C100747,Female,11/06/2023,67.0,One year,$82.55,0.0,South,NONE,0
+C100748,Female,16/12/2021,18.0,Month-to-month,$68.05,0.0,East,NONE,0
+C100749,Female,09/01/2022,17.0,Month-to-month,$73.35,1.0,South,NONE,0
+C100750,Female,01/08/2021,,Two year,$78.86,4.0,North,NONE,0
+C100751,FEMALE,08/01/2022,69.0,Month-to-month,$24.36,0.0,East,NONE,0
+C100752,Female,07/04/2023,59.0,Month-to-month,$94.57,1.0,North,NONE,0
+C100753,Female,20/04/2021,15.0,Month-to-month,$110.57,0.0,North,R3,1
+C100754,Male,19/04/2021,53.0,Two year,$84.62,3.0,South,NONE,0
+C100755,Female,14/01/2021,36.0,Month-to-month,$85.27,3.0,West,NONE,0
+C100756,Male,12/10/2021,32.0,Month-to-month,$36.84,0.0,East,NONE,0
+C100757,Male,06/05/2021,36.0,Month-to-month,$62.63,2.0,West,NONE,0
+C100758,Female,02/09/2022,39.0,One year,$48.76,1.0,East,NONE,0
+C100759,Female,17/06/2022,65.0,Two year,$53.26,1.0,East,NONE,0
+C100760,Female,13/03/2023,57.0,One year,$84.34,1.0,North,NONE,0
+C100761,Female,18/05/2023,3.0,Month-to-month,$48.92,4.0,North,R2,1
+C100762,Female,08/09/2021,55.0,Month-to-month,$62.40,1.0,East,NONE,0
+C100763,Female,12/04/2021,,One year,$26.83,1.0,North,NONE,0
+C100764,Female,19/04/2023,24.0,Two year,$61.83,1.0,West,NONE,0
+C100765,Female,25/05/2021,43.0,Month-to-month,$66.80,0.0,West,NONE,0
+C100766,Female,13/03/2021,70.0,One year,$50.90,4.0,West,NONE,0
+C100767,Female,06/09/2022,5.0,Month-to-month,$50.60,2.0,West,R3,1
+C100768,Male,17/11/2022,37.0,Month-to-month,$102.73,0.0,unknown,R2,1
+C100769,Female,29/09/2021,17.0,Month-to-month,$40.81,0.0,East,NONE,0
+C100770,Male,14/04/2022,65.0,One year,$43.99,3.0,East,NONE,0
+C100771,Male,11/02/2021,34.0,Two year,$48.82,1.0,West,R1,1
+C100772,Male,06/10/2021,61.0,One year,$88.98,0.0,North,NONE,0
+C100773,Male,10/03/2023,63.0,Month-to-month,$107.03,1.0,South,NONE,0
+C100774,Female,07/12/2022,8.0,One year,$71.64,1.0,East,NONE,0
+C100775,Male,15/05/2021,55.0,Month-to-month,$50.65,1.0,West,NONE,0
+C100776,male ,18/04/2023,,Month-to-month,$56.45,3.0,East,NONE,0
+C100777,Male,28/01/2022,59.0,Month-to-month,$86.30,1.0,East,NONE,0
+C100778,Male,08/10/2021,71.0,Month-to-month,$46.78,1.0,North,NONE,0
+C100779,Male,11/11/2022,55.0,Month-to-month,$94.06,0.0,South,NONE,0
+C100780,Female,17/10/2021,60.0,Month-to-month,$93.33,0.0,South,R3,1
+C100781,Female,04/12/2022,51.0,Month-to-month,$66.40,0.0,East,NONE,0
+C100782,Female,13/01/2021,21.0,Month-to-month,$77.92,1.0,North,R1,1
+C100783,Female,11/05/2023,61.0,Month-to-month,$79.99,2.0,North,NONE,0
+C100784,Male,30/11/2022,50.0,Two year,$96.08,2.0,South,NONE,0
+C100785,Male,18/06/2022,49.0,Two year,$43.97,2.0,South,NONE,0
+C100786,Female,28/05/2023,70.0,Month-to-month,$88.62,1.0,North,NONE,0
+C100787,Female,14/05/2021,53.0,One year,$57.50,1.0,West,NONE,0
+C100788,Female,04/03/2021,25.0,Two year,$49.64,2.0,East,NONE,0
+C100789,Female,14/03/2021,22.0,month-to-month,$67.05,2.0,South,NONE,0
+C100790,Female,12/04/2022,24.0,One year,$60.71,1.0,South,NONE,0
+C100791,Female,02/08/2022,12.0,Month-to-month,$45.25,2.0,East,R3,1
+C100792,Female,12/12/2021,6.0,One year,$33.05,1.0,North,NONE,0
+C100793,Male,27/04/2022,54.0,Two year,$46.16,3.0,East,NONE,0
+C100794,Male,14/02/2023,56.0,Month-to-month,$94.05,1.0,North,NONE,0
+C100795,Female,13/08/2021,12.0,Two year,$104.25,1.0,West,R3,1
+C100796,Female,19/05/2021,28.0,One year,$78.00,0.0,unknown,NONE,0
+C100797,Male,29/05/2021,66.0,One year,$88.72,1.0,North,NONE,0
+C100798,Male,08/01/2023,60.0,One year,$54.66,-999.0,North,NONE,0
+C100799,Male,12/11/2021,43.0,Two year,$63.46,0.0,East,NONE,0
+C100800,Male,15/04/2023,69.0,Month-to-month,$70.66,1.0,East,NONE,0
+C100801,Male,17/09/2021,24.0,One year,$43.37,0.0,South,NONE,0
+C100802,Female,27/06/2022,60.0,month-to-month,$45.20,1.0,West,NONE,0
+C100803,Male,16/11/2021,67.0,Month-to-month,$66.94,0.0,North,NONE,0
+C100804,Female,10/01/2022,43.0,One year,$58.59,2.0,West,NONE,0
+C100805,Male,13/11/2021,12.0,Month-to-month,$43.73,2.0,North,R1,1
+C100806,Female,22/07/2021,21.0,Month-to-month,$72.73,0.0,West,NONE,0
+C100807,Male,09/11/2022,37.0,One year,$59.73,1.0,East,NONE,0
+C100808,Female,07/01/2022,20.0,Two year,$85.43,0.0,North,NONE,0
+C100809,Male,20/02/2022,7.0,One year,$64.90,3.0,North,R3,1
+C100810,Female,23/04/2022,13.0,Month-to-month,$58.99,2.0,unknown,R2,1
+C100811,Female,03/02/2023,69.0,One year,$67.55,0.0,East,NONE,0
+C100812,Male,31/01/2022,28.0,Month-to-month,$61.56,0.0,East,NONE,0
+C100813,Female,28/03/2022,41.0,One year,$51.64,1.0,South,R3,1
+C100814,Male,29/04/2022,32.0,One year,$56.96,3.0,West,NONE,0
+C100815,Female,19/09/2021,58.0,One year,$79.99,3.0,South,NONE,0
+C100816,Female,24/01/2021,8.0,Month-to-month,$77.93,1.0,North,R1,1
+C100817,Female,12/04/2023,21.0,Month-to-month,$90.72,1.0,West,R3,1
+C100818,Female,28/03/2021,42.0,One year,$31.14,0.0,North,NONE,0
+C100819,Female,10/08/2022,57.0,Month-to-month,$57.14,2.0,North,NONE,0
+C100820,Male,13/01/2023,33.0,One year,$56.71,0.0,West,NONE,0
+C100821,Male,29/01/2023,50.0,Month-to-month,$68.44,2.0,East,NONE,0
+C100822,Female,24/11/2021,57.0,Month-to-month,$55.96,1.0,East,NONE,0
+C100823,Female,29/07/2021,46.0,Month-to-month,$54.74,1.0,South,NONE,0
+C100824,Female,04/02/2021,59.0,One year,$80.66,2.0,East,NONE,0
+C100825,Male,26/05/2023,68.0,Two year,$68.56,1.0,North,NONE,0
+C100826,Male,07/04/2023,16.0,Two year,$41.67,2.0,East,NONE,0
+C100827,Male,26/07/2022,31.0,Month-to-month,$91.69,1.0,South,NONE,0
+C100828,Female,27/06/2021,17.0,One year,$84.94,1.0,West,NONE,0
+C100829,Male,04/12/2021,30.0,Month-to-month,$53.52,2.0,West,NONE,0
+C100830,Female,03/05/2023,1.0,One year,$81.63,1.0,East,NONE,0
+C100831,Male,14/08/2021,50.0,Month-to-month,$50.30,4.0,North,NONE,0
+C100832,Male,14/03/2023,17.0,Month-to-month,$87.51,2.0,East,NONE,0
+C100833,Female,30/03/2021,60.0,Month-to-month,$60.64,0.0,East,NONE,0
+C100834,Female,01/02/2022,52.0,Month-to-month,$48.94,2.0,West,NONE,0
+C100835,Male,30/01/2021,24.0,One year,$57.54,2.0,South,R3,1
+C100836,Female,02/12/2021,33.0,One year,$49.68,-999.0,East,NONE,0
+C100837,Female,26/06/2021,48.0,One year,$68.84,3.0,East,NONE,0
+C100838,Male,02/06/2023,30.0,Month-to-month,$68.50,0.0,East,NONE,0
+C100839,Male,06/10/2021,15.0,One year,$65.72,4.0,East,NONE,0
+C100840,Female,10/09/2021,4.0,Month-to-month,$53.87,4.0,North,NONE,0
+C100841,Male,23/04/2022,40.0,One year,$15.00,2.0,North,NONE,0
+C100842,Female,05/11/2021,38.0,Month-to-month,$66.86,2.0,East,NONE,0
+C100843,Male,25/12/2021,55.0,One year,$27.08,3.0,West,R3,1
+C100844,Male,04/12/2021,10.0,Month-to-month,$69.88,3.0,West,NONE,0
+C100845,Female,10/02/2021,5.0,Month-to-month,$87.62,0.0,South,R1,1
+C100846,Male,03/12/2021,53.0,Month-to-month,$70.48,1.0,North,NONE,0
+C100847,Female,10/05/2021,52.0,Month-to-month,$57.21,3.0,North,R1,1
+C100848,Male,17/02/2021,57.0,month-to-month,$61.40,3.0,North,NONE,0
+C100849,Male,17/01/2021,,One year,$62.34,2.0,North,NONE,0
+C100850,Male,31/05/2022,47.0,Two year,$54.02,3.0,South,R3,1
+C100851,Female,06/02/2021,69.0,Month-to-month,$53.32,3.0,West,NONE,0
+C100852,Male,25/10/2021,55.0,Month-to-month,$46.52,2.0,North,NONE,0
+C100853,Female,25/09/2021,34.0,One year,$88.76,2.0,West,R2,1
+C100854,Male,01/01/2022,34.0,Month-to-month,$64.69,1.0,South,NONE,0
+C100855,Male,29/07/2022,30.0,Two year,$84.13,4.0,South,NONE,0
+C100856,Female,01/03/2022,4.0,Month-to-month,$60.00,0.0,West,NONE,0
+C100857,Male,18/05/2021,52.0,Month-to-month,$66.44,1.0,South,NONE,0
+C100858,Female,03/06/2023,39.0,Month-to-month,$61.59,1.0,West,R1,1
+C100859,Male,07/03/2023,38.0,Month-to-month,$74.26,3.0,East,R3,1
+C100860,male ,13/02/2022,600.0,Month-to-month,$81.53,3.0,North,NONE,0
+C100861,Female,08/06/2023,52.0,Month-to-month,$69.79,2.0,North,R2,1
+C100862,Female,03/09/2021,69.0,One year,$51.52,2.0,North,NONE,0
+C100863,Female,08/07/2022,7.0,Two year,$49.40,0.0,West,NONE,0
+C100864,Female,01/06/2023,68.0,Month-to-month,$98.18,2.0,North,NONE,0
+C100865,Male,13/02/2021,40.0,One year,$59.40,0.0,North,NONE,0
+C100866,Male,23/05/2021,29.0,Month-to-month,$59.18,0.0,West,NONE,0
+C100867,Male,13/06/2021,40.0,One year,$94.30,1.0,North,NONE,0
+C100868,Female,07/02/2023,3.0,Month-to-month,$86.76,0.0,unknown,R2,1
+C100869,Male,05/04/2022,67.0,Month-to-month,$75.68,0.0,South,NONE,0
+C100870,Male,02/02/2022,45.0,Two year,$57.01,0.0,East,NONE,0
+C100871,Female,22/04/2023,3.0,One year,$112.06,1.0,South,R3,1
+C100872,Female,23/06/2022,65.0,Month-to-month,$72.86,0.0,East,NONE,0
+C100873,Male,03/06/2023,33.0,Month-to-month,$75.94,3.0,North,NONE,0
+C100874,Female,17/06/2023,9.0,Two year,$61.58,0.0,South,NONE,0
+C100875,Female,26/10/2022,45.0,Two year,$36.71,1.0,South,NONE,0
+C100876,Male,29/01/2021,5.0,One year,$38.30,2.0,West,NONE,0
+C100877,Female,13/03/2023,40.0,Two year,$73.14,2.0,West,NONE,0
+C100878,Male,13/08/2021,55.0,Two year,$72.84,1.0,South,NONE,0
+C100879,Female,29/03/2021,,One year,$60.20,2.0,West,R1,1
+C100880,male ,17/06/2021,57.0,One year,$41.57,0.0,North,NONE,0
+C100881,Female,02/04/2022,43.0,Month-to-month,$36.17,1.0,North,NONE,0
+C100882,Female,04/07/2022,,Month-to-month,$58.44,0.0,East,NONE,0
+C100883,Male,07/03/2022,16.0,One year,$35.88,2.0,West,NONE,0
+C100884,Female,08/05/2022,1.0,Two year,$82.98,2.0,West,R2,1
+C100885,Male,14/07/2021,14.0,Month-to-month,$88.05,0.0,South,NONE,0
+C100886,Female,04/04/2021,21.0,Month-to-month,$121.58,0.0,West,NONE,0
+C100887,Male,23/05/2022,63.0,Month-to-month,$82.57,2.0,West,NONE,0
+C100888,Male,14/11/2022,37.0,One year,$53.14,3.0,North,NONE,0
+C100889,Female,22/05/2022,15.0,Month-to-month,$47.57,1.0,South,NONE,0
+C100890,Male,15/07/2022,53.0,One year,$15.00,1.0,North,NONE,0
+C100891,Male,25/05/2023,33.0,Month-to-month,$53.10,1.0,South,R3,1
+C100892,Female,08/12/2021,60.0,One year,$61.46,2.0,South,NONE,0
+C100893,FEMALE,02/03/2021,54.0,One year,$84.36,0.0,East,NONE,0
+C100894,Male,02/09/2021,67.0,Month-to-month,$77.23,2.0,West,NONE,0
+C100895,Female,27/09/2021,51.0,Month-to-month,$76.77,1.0,South,NONE,0
+C100896,Female,23/08/2022,8.0,Month-to-month,$69.27,1.0,North,R1,1
+C100897,Female,03/06/2021,40.0,One year,$78.22,1.0,South,NONE,0
+C100898,Male,10/08/2022,31.0,Month-to-month,$93.95,1.0,East,R1,1
+C100899,Male,20/07/2021,58.0,Month-to-month,$43.70,2.0,East,NONE,0
+C100900,Male,13/03/2022,11.0,Month-to-month,$55.85,2.0,East,NONE,0
+C100901,Female,14/10/2021,34.0,Month-to-month,$37.23,0.0,East,NONE,0
+C100902,Male,28/11/2022,59.0,Two year,$97.37,2.0,West,NONE,0
+C100903,Male,29/11/2021,45.0,Two year,$90.94,1.0,South,NONE,0
+C100904,Female,21/11/2021,3.0,Two year,$80.05,2.0,East,NONE,0
+C100905,Male,12/05/2023,59.0,Two year,$41.03,1.0,West,NONE,0
+C100906,Male,07/03/2021,27.0,One year,$68.46,0.0,West,NONE,0
+C100907,Female,23/10/2021,49.0,Month-to-month,$60.31,0.0,East,NONE,0
+C100908,Female,21/10/2021,47.0,Two year,$66.62,2.0,North,NONE,0
+C100909,Female,12/03/2022,46.0,One year,$61.24,1.0,West,NONE,0
+C100910,Female,09/07/2021,30.0,One year,$75.40,0.0,West,NONE,0
+C100911,Male,30/05/2021,29.0,One year,$57.10,1.0,East,NONE,0
+C100912,Female,15/01/2021,8.0,Two year,$82.09,0.0,West,NONE,0
+C100913,Female,18/07/2021,40.0,Month-to-month,$69.83,1.0,North,NONE,0
+C100914,Male,16/09/2022,21.0,One year,$59.14,0.0,West,NONE,0
+C100915,Male,15/07/2021,29.0,Month-to-month,$62.76,1.0,East,NONE,0
+C100916,Male,17/08/2021,12.0,Month-to-month,$56.19,2.0,South,NONE,0
+C100917,Female,28/05/2022,53.0,Month-to-month,$81.28,1.0,North,NONE,0
+C100918,Female,23/03/2022,66.0,Month-to-month,$59.57,2.0,South,R1,1
+C100919,Male,28/09/2021,28.0,Month-to-month,$70.90,1.0,North,NONE,0
+C100920,Male,09/09/2021,31.0,Month-to-month,$57.15,1.0,East,NONE,0
+C100921,Male,08/09/2021,34.0,Month-to-month,$35.30,4.0,East,NONE,0
+C100922,Female,16/01/2021,6.0,Two year,$83.12,0.0,South,NONE,0
+C100923,Male,17/04/2022,54.0,One year,$43.84,0.0,North,NONE,0
+C100924,Female,17/03/2022,63.0,One year,$78.58,2.0,South,NONE,0
+C100925,Female,15/01/2021,36.0,Two year,$73.40,-999.0,North,R3,1
+C100926,Female,23/11/2021,5.0,Month-to-month,$31.88,1.0,East,NONE,0
+C100927,Female,17/02/2023,25.0,Month-to-month,$46.11,2.0,East,NONE,0
+C100928,Male,29/04/2022,12.0,Month-to-month,$54.72,1.0,East,NONE,0
+C100929,Female,16/02/2021,59.0,Month-to-month,$48.59,2.0,West,NONE,0
+C100930,Female,10/06/2022,57.0,Two year,$41.36,3.0,North,NONE,0
+C100931,Male,06/01/2022,28.0,Month-to-month,$79.80,1.0,North,R3,1
+C100932,Female,16/02/2023,27.0,One year,$60.21,2.0,North,NONE,0
+C100933,Female,09/06/2023,60.0,Two year,$72.71,2.0,South,NONE,0
+C100934,Female,23/05/2021,7.0,Month-to-month,$56.39,2.0,North,R3,1
+C100935,Female,01/06/2021,56.0,One year,$71.11,1.0,North,NONE,0
+C100936,Female,03/12/2022,69.0,Month-to-month,$49.98,1.0,West,NONE,0
+C100937,Female,10/02/2021,32.0,Month-to-month,$64.47,3.0,East,NONE,0
+C100938,Female,27/07/2022,54.0,Month-to-month,$76.64,2.0,South,NONE,0
+C100939,Male,14/03/2022,51.0,Month-to-month,$65.90,3.0,East,NONE,0
+C100940,Female,28/02/2021,64.0,Month-to-month,$55.86,2.0,West,NONE,0
+C100941,Male,22/07/2022,3.0,Month-to-month,$43.27,6.0,South,R3,1
+C100942,Female,23/11/2022,51.0,Two year,$68.35,4.0,East,NONE,0
+C100943,Male,11/12/2021,28.0,Month-to-month,$71.90,0.0,North,NONE,0
+C100944,Female,24/05/2021,62.0,Month-to-month,$59.83,0.0,West,NONE,0
+C100945,Male,18/07/2021,62.0,Two year,$49.61,0.0,East,NONE,0
+C100946,Male,23/03/2021,21.0,Month-to-month,$75.85,3.0,East,R2,1
+C100947,Female,14/09/2022,42.0,Two year,$114.63,0.0,East,R1,1
+C100948,Female,11/04/2022,36.0,Two year,$58.95,2.0,unknown,R2,1
+C100949,Male,15/06/2022,,One year,$71.73,1.0,East,NONE,0
+C100950,Male,19/05/2022,60.0,Month-to-month,$72.55,3.0,North,NONE,0
+C100951,Male,09/11/2021,48.0,Month-to-month,$15.00,3.0,East,NONE,0
+C100952,FEMALE,18/01/2023,54.0,Month-to-month,$67.48,2.0,North,NONE,0
+C100953,Male,09/07/2022,49.0,Month-to-month,$50.87,2.0,West,R3,1
+C100954,Male,04/09/2021,18.0,Month-to-month,$92.69,0.0,West,R3,1
+C100955,Female,27/01/2023,42.0,Month-to-month,$59.92,3.0,South,NONE,0
+C100956,Male,10/07/2021,,Two year,$49.45,3.0,North,NONE,0
+C100957,Male,09/04/2022,30.0,Month-to-month,$60.63,2.0,West,NONE,0
+C100958,Female,28/04/2021,8.0,Two year,$68.33,1.0,West,R1,1
+C100959,Female,16/12/2021,14.0,One year,$53.80,-999.0,North,NONE,0
+C100960,Male,03/10/2022,25.0,Month-to-month,$63.95,2.0,North,NONE,0
+C100961,Female,09/07/2022,21.0,One year,$37.92,1.0,South,NONE,0
+C100962,Male,03/03/2023,46.0,Month-to-month,$60.49,1.0,East,NONE,0
+C100963,Male,31/03/2022,21.0,Month-to-month,$80.51,1.0,North,NONE,0
+C100964,Male,15/05/2021,,Two year,$104.38,0.0,West,R1,1
+C100965,Female,30/03/2021,31.0,Month-to-month,$79.13,0.0,South,NONE,0
+C100966,Female,16/05/2023,41.0,Month-to-month,$70.44,1.0,East,NONE,0
+C100967,Male,24/03/2023,71.0,Month-to-month,$88.68,2.0,West,NONE,0
+C100968,FEMALE,20/02/2023,37.0,One year,$85.38,1.0,North,NONE,0
+C100969,Female,22/04/2021,26.0,Month-to-month,$98.28,1.0,West,NONE,0
+C100970,Male,24/04/2021,23.0,Month-to-month,$86.65,1.0,South,NONE,0
+C100971,Female,31/10/2022,32.0,One year,$62.64,0.0,South,NONE,0
+C100972,Female,28/03/2023,66.0,Month-to-month,$70.17,4.0,North,R1,1
+C100973,Male,25/01/2022,27.0,One year,$68.58,1.0,South,NONE,0
+C100974,Male,15/09/2022,18.0,Month-to-month,$71.04,1.0,West,NONE,0
+C100975,Male,07/12/2022,,Month-to-month,$69.01,1.0,South,R2,1
+C100976,Female,01/04/2023,55.0,Month-to-month,$49.35,2.0,West,R1,1
+C100977,Female,16/04/2022,68.0,One year,$22.93,1.0,West,NONE,0
+C100978,Female,09/01/2023,20.0,Two year,$51.57,0.0,East,NONE,0
+C100979,Female,09/01/2023,64.0,One year,$24.48,2.0,South,NONE,0
+C100980,Male,19/07/2022,61.0,Month-to-month,$66.36,1.0,North,NONE,0
+C100981,Female,27/02/2022,27.0,Month-to-month,$65.09,1.0,North,NONE,0
+C100982,Male,14/01/2021,24.0,Month-to-month,$31.49,0.0,West,NONE,0
+C100983,Female,11/08/2021,19.0,Month-to-month,$78.76,3.0,West,NONE,0
+C100984,Male,04/04/2021,23.0,Month-to-month,$82.34,1.0,North,R1,1
+C100985,Female,25/11/2022,63.0,Month-to-month,$66.92,2.0,East,NONE,0
+C100986,Male,31/01/2023,23.0,Two year,$98.35,2.0,West,NONE,0
+C100987,Male,15/01/2023,36.0,One year,$102.43,5.0,South,R3,1
+C100988,Female,15/09/2021,67.0,Two year,$40.88,0.0,East,NONE,0
+C100989,Female,29/03/2022,49.0,One year,$85.73,0.0,West,R1,1
+C100990,Female,03/12/2021,10.0,Month-to-month,$73.82,4.0,North,R2,1
+C100991,Male,17/04/2023,6.0,Month-to-month,$73.37,1.0,East,R1,1
+C100992,Male,19/07/2021,16.0,Month-to-month,$83.69,3.0,East,NONE,0
+C100993,Female,29/09/2022,62.0,Month-to-month,$50.62,0.0,North,NONE,0
+C100994,Male,01/11/2021,17.0,Month-to-month,$53.15,3.0,East,NONE,0
+C100995,Female,20/04/2023,23.0,One year,$48.47,2.0,West,NONE,0
+C100996,Male,29/12/2021,39.0,Month-to-month,$49.90,1.0,East,NONE,0
+C100997,Male,25/06/2021,36.0,Month-to-month,$63.03,0.0,South,NONE,0
+C100998,Female,16/11/2021,6.0,Month-to-month,$35.96,0.0,South,NONE,0
+C100999,Female,30/04/2023,15.0,One year,$44.09,1.0,North,NONE,0
+C100778,Male,08/10/2021,71.0,Month-to-month,$46.78,1.0,North,NONE,0
+C100334,Male,13/01/2021,33.0,Month-to-month,$47.79,2.0,East,R2,1
+C100271,Female,26/05/2022,32.0,Two year,$50.88,1.0,West,R3,1
+C100802,Female,27/06/2022,60.0,month-to-month,$45.20,1.0,West,NONE,0
+C100216,Female,16/05/2021,62.0,Month-to-month,$66.99,1.0,South,NONE,0
+C100408,Female,23/01/2021,55.0,Month-to-month,$101.03,1.0,North,NONE,0
+C100812,Male,31/01/2022,28.0,Month-to-month,$61.56,0.0,East,NONE,0
+C100094,Female,15/03/2022,18.0,Month-to-month,$63.64,0.0,East,NONE,0
+C100487,Female,08/08/2022,47.0,Month-to-month,$61.92,1.0,West,NONE,0
+C100170,Female,26/01/2022,69.0,month-to-month,$44.08,1.0,North,NONE,0
+C100024,Female,03/12/2022,52.0,Month-to-month,$44.93,3.0,South,NONE,0
+C100242,Female,22/08/2022,62.0,One year,$89.90,2.0,West,NONE,0
+C100542,FEMALE,09/03/2023,61.0,Month-to-month,$79.35,2.0,West,NONE,0
+C100930,Female,10/06/2022,57.0,Two year,$41.36,3.0,North,NONE,0
+C100886,Female,04/04/2021,21.0,Month-to-month,$121.58,0.0,West,NONE,0
+C100426,Male,12/05/2021,22.0,One year,$60.18,0.0,South,NONE,0
+C100125,Female,09/03/2021,49.0,Month-to-month,$61.61,1.0,East,NONE,0
+C100453,Female,15/04/2023,47.0,Month-to-month,$47.36,1.0,North,R2,1
+C100650,Male,09/03/2023,19.0,month-to-month,$69.69,2.0,North,R1,1
+C100913,Female,18/07/2021,40.0,Month-to-month,$69.83,1.0,North,NONE,0
+C100168,Female,14/06/2023,27.0,Month-to-month,$54.83,1.0,North,R1,1
+C100776,male ,18/04/2023,,Month-to-month,$56.45,3.0,East,NONE,0
+C100572,Female,20/05/2021,20.0,Month-to-month,$49.93,0.0,East,NONE,0
+C100848,Male,17/02/2021,57.0,month-to-month,$61.40,3.0,North,NONE,0
+C100875,Female,26/10/2022,45.0,Two year,$36.71,1.0,South,NONE,0
