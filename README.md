@@ -28,7 +28,7 @@ A measured evaluation of the platform itself are planned
 
 ```bash
 sudo apt-get install -y python3.11 python3.11-venv
-git clone <your-repo-url> insightforge && cd insightforge
+git clone <https://github.com/ALIHATARIQ01/Insightforge-source> insightforge && cd insightforge
 python3.11 -m venv .venv && source .venv/bin/activate
 pip install -r requirements-dev.txt     # runtime + test tools (requirements.txt is runtime only)
 cp .env.example .env                    # optional: add LLM keys
