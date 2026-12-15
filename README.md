@@ -24,6 +24,8 @@ What it does differently:
 A measured evaluation of the platform itself are planned
 (Phases 6 and 7) and are **not** implemented yet.
 
+**Live demo:** [https://cs-video-courses-kptcknvme7ispsybtnwrem.streamlit.app/](https://cs-video-courses-kptcknvme7ispsybtnwrem.streamlit.app/)
+
 ## Quick start (Ubuntu, Python 3.11)
 
 ```bash
